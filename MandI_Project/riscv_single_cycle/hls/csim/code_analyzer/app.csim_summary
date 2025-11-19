@@ -1,0 +1,80 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls\\csim\\code_analyzer\\app.csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Wed Nov 19 16:44:56 2025",
+ "timestampMillis": "1763550896880",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [],
+  "toolVersion": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Wed Nov 19 16:44:56 2025",
+ "timestampMillis": "1763550896880",
+ "buildStep": {
+  "cmdId": "fb060cd9-c538-11f0-908c-ec63d7d3c0f1",
+  "name": "vitis_c++",
+  "logFile": "",
+  "commandLine": "vitis_c++ code_analyzer",
+  "args": [
+   "code_analyzer"
+  ],
+  "iniFiles": [],
+  "cwd": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Nov 19 16:44:56 2025",
+ "timestampMillis": "1763550896883",
+ "status": {
+  "cmdId": "fb060cd9-c538-11f0-908c-ec63d7d3c0f1",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Nov 19 16:45:07 2025",
+ "timestampMillis": "1763550907703",
+ "status": {
+  "cmdId": "fb060cd9-c538-11f0-908c-ec63d7d3c0f1",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Nov 19 16:45:07 2025",
+ "timestampMillis": "1763550907703",
+ "report": {
+  "path": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "VCXX_CODE_ANALYZER",
+  "cmdId": "fb060cd9-c538-11f0-908c-ec63d7d3c0f1"
+ }
+}
+</ENTRY>

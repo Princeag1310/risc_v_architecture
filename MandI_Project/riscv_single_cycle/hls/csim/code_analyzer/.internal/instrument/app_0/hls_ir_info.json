@@ -1,0 +1,697 @@
+{
+    "top_level_hw_fn_id": 341,
+    "functions": {
+        "200": {
+            "fn_id": 200,
+            "mangled_name": "_GLOBAL__sub_I_tb_riscv.cpp",
+            "fully_qualified_name": "_GLOBAL__sub_I_tb_riscv",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "201": {
+            "fn_id": 201,
+            "mangled_name": "__cxx_global_var_init",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "202": {
+            "fn_id": 202,
+            "mangled_name": "__cxx_global_var_init.1",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "203": {
+            "fn_id": 203,
+            "mangled_name": "__cxx_global_var_init.2",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "204": {
+            "fn_id": 204,
+            "mangled_name": "__cxx_global_var_init.3",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "205": {
+            "fn_id": 205,
+            "mangled_name": "__cxx_global_var_init.4",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "206": {
+            "fn_id": 206,
+            "mangled_name": "__cxx_global_var_init.5",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "207": {
+            "fn_id": 207,
+            "mangled_name": "__cxx_global_var_init.6",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "208": {
+            "fn_id": 208,
+            "mangled_name": "__cxx_global_var_init.7",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "209": {
+            "fn_id": 209,
+            "mangled_name": "__cxx_global_var_init.8",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "210": {
+            "fn_id": 210,
+            "mangled_name": "__cxx_global_var_init.9",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "211": {
+            "fn_id": 211,
+            "mangled_name": "_ZN7ap_uintILi7EEC1Ei",
+            "fully_qualified_name": "ap_uint<7>::ap_uint",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\ap_int.h",
+                "line": 291,
+                "column": 0
+            }
+        },
+        "212": {
+            "fn_id": 212,
+            "mangled_name": "_ZN7ap_uintILi7EEC2Ei",
+            "fully_qualified_name": "ap_uint<7>::ap_uint",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\ap_int.h",
+                "line": 291,
+                "column": 0
+            }
+        },
+        "213": {
+            "fn_id": 213,
+            "mangled_name": "_ZN11ap_int_baseILi7ELb0EEC2Ei",
+            "fully_qualified_name": "ap_int_base<7, false>::ap_int_base",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_int_base.h",
+                "line": 226,
+                "column": 0
+            }
+        },
+        "214": {
+            "fn_id": 214,
+            "mangled_name": "_ZN11ap_int_baseILi7ELb0EE18checkOverflowBaseCIiEEvT_",
+            "fully_qualified_name": "ap_int_base<7, false>::checkOverflowBaseC<int>",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_int_base.h",
+                "line": 723,
+                "column": 0
+            }
+        },
+        "215": {
+            "fn_id": 215,
+            "mangled_name": "_ZN10ap_privateILi7ELb0ELb1EEC1Ei",
+            "fully_qualified_name": "ap_private<7, false, true>::ap_private",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_private.h",
+                "line": 1703,
+                "column": 0
+            }
+        },
+        "216": {
+            "fn_id": 216,
+            "mangled_name": "_ZN12ssdm_int_simILi7ELb0EEC2E10ap_privateILi7ELb0ELb1EE",
+            "fully_qualified_name": "ssdm_int_sim<7, false>::ssdm_int_sim",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_common.h",
+                "line": 661,
+                "column": 0
+            }
+        },
+        "217": {
+            "fn_id": 217,
+            "mangled_name": "_ZN10ap_privateILi7ELb0ELb1EEaSEi",
+            "fully_qualified_name": "ap_private<7, false, true>::operator=",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_private.h",
+                "line": 1541,
+                "column": 0
+            }
+        },
+        "218": {
+            "fn_id": 218,
+            "mangled_name": "_ZN10ap_privateILi7ELb0ELb1EE10set_canaryEv",
+            "fully_qualified_name": "ap_private<7, false, true>::set_canary",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_private.h",
+                "line": 1405,
+                "column": 0
+            }
+        },
+        "219": {
+            "fn_id": 219,
+            "mangled_name": "_ZN10ap_privateILi7ELb0ELb1EE15clearUnusedBitsEv",
+            "fully_qualified_name": "ap_private<7, false, true>::clearUnusedBits",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_private.h",
+                "line": 2231,
+                "column": 0
+            }
+        },
+        "220": {
+            "fn_id": 220,
+            "mangled_name": "_ZN10ap_privateILi7ELb0ELb1EE12check_canaryEv",
+            "fully_qualified_name": "ap_private<7, false, true>::check_canary",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_private.h",
+                "line": 1404,
+                "column": 0
+            }
+        },
+        "221": {
+            "fn_id": 221,
+            "mangled_name": "_ZN10ap_privateILi7ELb0ELb1EEC2Ei",
+            "fully_qualified_name": "ap_private<7, false, true>::ap_private",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "c:\\xilinx\\2025.1\\win64\\tools\\vcxx\\data\\include\\etc\\ap_private.h",
+                "line": 1703,
+                "column": 0
+            }
+        },
+        "223": {
+            "fn_id": 223,
+            "mangled_name": "__dtor__ZStL8__ioinit",
+            "fully_qualified_name": "__dtor__ZStL8__ioinit",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Xilinx\\2025.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\include\\c++\\9.5.0\\iostream",
+                "line": 74,
+                "column": 0
+            }
+        },
+        "326": {
+            "fn_id": 326,
+            "mangled_name": "_GLOBAL__sub_I_riscv_single_cycle.cpp",
+            "fully_qualified_name": "_GLOBAL__sub_I_riscv_single_cycle",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "327": {
+            "fn_id": 327,
+            "mangled_name": "__cxx_global_var_init.10",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "328": {
+            "fn_id": 328,
+            "mangled_name": "__cxx_global_var_init.1.11",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "329": {
+            "fn_id": 329,
+            "mangled_name": "__cxx_global_var_init.2.12",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "330": {
+            "fn_id": 330,
+            "mangled_name": "__cxx_global_var_init.3.13",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "331": {
+            "fn_id": 331,
+            "mangled_name": "__cxx_global_var_init.4.14",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "332": {
+            "fn_id": 332,
+            "mangled_name": "__cxx_global_var_init.5.15",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "333": {
+            "fn_id": 333,
+            "mangled_name": "__cxx_global_var_init.6.16",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "334": {
+            "fn_id": 334,
+            "mangled_name": "__cxx_global_var_init.7.17",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "335": {
+            "fn_id": 335,
+            "mangled_name": "__cxx_global_var_init.8.18",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "336": {
+            "fn_id": 336,
+            "mangled_name": "__cxx_global_var_init.9.19",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "337": {
+            "fn_id": 337,
+            "mangled_name": "__dtor__ZStL8__ioinit.30",
+            "fully_qualified_name": "__dtor__ZStL8__ioinit",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Xilinx\\2025.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\include\\c++\\9.5.0\\iostream",
+                "line": 74,
+                "column": 0
+            }
+        },
+        "338": {
+            "fn_id": 338,
+            "mangled_name": "_GLOBAL__sub_I_riscv_single_cycle.cpp.32",
+            "fully_qualified_name": "_GLOBAL__sub_I_riscv_single_cycle",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "339": {
+            "fn_id": 339,
+            "mangled_name": "__cxx_global_var_init.33",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "340": {
+            "fn_id": 340,
+            "mangled_name": "__dtor__ZStL8__ioinit.35",
+            "fully_qualified_name": "__dtor__ZStL8__ioinit",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Xilinx\\2025.1\\tps\\mingw\\10.0.0\\win64.o\\nt\\include\\c++\\9.5.0\\iostream",
+                "line": 74,
+                "column": 0
+            }
+        },
+        "341": {
+            "fn_id": 341,
+            "mangled_name": "_Z18riscv_single_cycleP7ap_uintILi32EES1_",
+            "fully_qualified_name": "riscv_single_cycle",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+                "line": 11,
+                "column": 1
+            }
+        },
+        "342": {
+            "fn_id": 342,
+            "mangled_name": "_ZN7RegFileC1Ev",
+            "fully_qualified_name": "RegFile::RegFile",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\reg_file.h",
+                "line": 11,
+                "column": 5
+            }
+        },
+        "343": {
+            "fn_id": 343,
+            "mangled_name": "_Z12control_unit7ap_uintILi7EER14ControlSignals",
+            "fully_qualified_name": "control_unit",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\control.h",
+                "line": 16,
+                "column": 1
+            }
+        },
+        "344": {
+            "fn_id": 344,
+            "mangled_name": "_Z7imm_gen7ap_uintILi32EE",
+            "fully_qualified_name": "imm_gen",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\imm_gen.h",
+                "line": 7,
+                "column": 1
+            }
+        },
+        "345": {
+            "fn_id": 345,
+            "mangled_name": "_ZNK7RegFile4readE7ap_uintILi5EE",
+            "fully_qualified_name": "RegFile::read",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\reg_file.h",
+                "line": 21,
+                "column": 5
+            }
+        },
+        "346": {
+            "fn_id": 346,
+            "mangled_name": "_Z11alu_execute7ap_uintILi7EES_ILi3EES0_S_ILi32EES2_",
+            "fully_qualified_name": "alu_execute",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\alu.h",
+                "line": 8,
+                "column": 1
+            }
+        },
+        "347": {
+            "fn_id": 347,
+            "mangled_name": "_ZNK7DataMem4readEP7ap_uintILi32EES1_",
+            "fully_qualified_name": "DataMem::read",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\data_mem.h",
+                "line": 10,
+                "column": 5
+            }
+        },
+        "348": {
+            "fn_id": 348,
+            "mangled_name": "_ZN7DataMem5writeEP7ap_uintILi32EES1_S1_",
+            "fully_qualified_name": "DataMem::write",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\data_mem.h",
+                "line": 17,
+                "column": 5
+            }
+        },
+        "349": {
+            "fn_id": 349,
+            "mangled_name": "_ZN7RegFile5writeE7ap_uintILi5EES0_ILi32EE",
+            "fully_qualified_name": "RegFile::write",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\reg_file.h",
+                "line": 29,
+                "column": 5
+            }
+        },
+        "350": {
+            "fn_id": 350,
+            "mangled_name": "_ZN7RegFileC2Ev",
+            "fully_qualified_name": "RegFile::RegFile",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\reg_file.h",
+                "line": 11,
+                "column": 5
+            }
+        }
+    },
+    "loops": {
+        "7": {
+            "fn_id": 350,
+            "lp_id": 7
+        }
+    },
+    "used_types": [
+        {
+            "type_name": "ControlSignals",
+            "dwarf_tag": "struct",
+            "count": 1
+        },
+        {
+            "type_name": "DataMem",
+            "dwarf_tag": "struct",
+            "count": 3
+        },
+        {
+            "type_name": "Init",
+            "dwarf_tag": "class",
+            "count": 3
+        },
+        {
+            "type_name": "RegFile",
+            "dwarf_tag": "struct",
+            "count": 5
+        },
+        {
+            "type_name": "ap_int",
+            "dwarf_tag": "struct",
+            "count": 12
+        },
+        {
+            "type_name": "ap_int_base",
+            "dwarf_tag": "struct",
+            "count": 2
+        },
+        {
+            "type_name": "ap_private",
+            "dwarf_tag": "class",
+            "count": 6
+        },
+        {
+            "type_name": "ap_uint",
+            "dwarf_tag": "struct",
+            "count": 43
+        },
+        {
+            "type_name": "bool",
+            "dwarf_tag": "base",
+            "count": 1
+        },
+        {
+            "type_name": "int",
+            "dwarf_tag": "base",
+            "count": 1
+        },
+        {
+            "type_name": "ssdm_int_sim",
+            "dwarf_tag": "struct",
+            "count": 1
+        },
+        {
+            "type_name": "unsigned int",
+            "dwarf_tag": "base",
+            "count": 8
+        }
+    ]
+}

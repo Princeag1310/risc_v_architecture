@@ -1,0 +1,80 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./control.h:17:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="control_unit" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./imm_gen.h:8:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="imm_gen" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./alu.h:12:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="alu_execute" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./reg_file.h:12:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="RegFile" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=regs complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./reg_file.h:15:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="RegFile" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./reg_file.h:22:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="read" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./reg_file.h:30:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="write" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./inst_mem.h:10:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="read" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./data_mem.h:11:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="read" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="./data_mem.h:18:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="write" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="riscv_single_cycle" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=riscv_single_cycle" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="riscv_single_cycle.cpp:12:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="riscv_single_cycle" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=imem offset=slave bundle=IMEM" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="riscv_single_cycle.cpp:13:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="riscv_single_cycle" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=dmem offset=slave bundle=DMEM" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="riscv_single_cycle.cpp:14:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="riscv_single_cycle" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="riscv_single_cycle.cpp:15:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="riscv_single_cycle" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:68:12" msg_body="Inlining function 'RegFile::write(ap_uint&lt;5&gt;, ap_uint&lt;32&gt;)' into 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)'">
+        <args Callee="RegFile::write(ap_uint&lt;5&gt;, ap_uint&lt;32&gt;)" Callee-DebugLoc="File ./reg_file.h Line 29 Column 0" Caller="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)" Caller-DebugLoc="File riscv_single_cycle.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:60:17" msg_body="Inlining function 'DataMem::write(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;, ap_uint&lt;32&gt;)' into 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)'">
+        <args Callee="DataMem::write(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;, ap_uint&lt;32&gt;)" Callee-DebugLoc="File ./data_mem.h Line 17 Column 0" Caller="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)" Caller-DebugLoc="File riscv_single_cycle.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:58:28" msg_body="Inlining function 'DataMem::read(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;) const' into 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)'">
+        <args Callee="DataMem::read(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;) const" Callee-DebugLoc="File ./data_mem.h Line 10 Column 0" Caller="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)" Caller-DebugLoc="File riscv_single_cycle.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:51:22" msg_body="Inlining function 'alu_execute(ap_uint&lt;7&gt;, ap_uint&lt;3&gt;, ap_uint&lt;7&gt;, ap_uint&lt;32&gt;, ap_uint&lt;32&gt;)' into 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)'">
+        <args Callee="alu_execute(ap_uint&lt;7&gt;, ap_uint&lt;3&gt;, ap_uint&lt;7&gt;, ap_uint&lt;32&gt;, ap_uint&lt;32&gt;)" Callee-DebugLoc="File ./alu.h Line 11 Column 0" Caller="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)" Caller-DebugLoc="File riscv_single_cycle.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:49:21" msg_body="Inlining function 'RegFile::read(ap_uint&lt;5&gt;) const' into 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)'">
+        <args Callee="RegFile::read(ap_uint&lt;5&gt;) const" Callee-DebugLoc="File ./reg_file.h Line 21 Column 0" Caller="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)" Caller-DebugLoc="File riscv_single_cycle.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:43:15" msg_body="Inlining function 'imm_gen(ap_uint&lt;32&gt;)' into 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)'">
+        <args Callee="imm_gen(ap_uint&lt;32&gt;)" Callee-DebugLoc="File ./imm_gen.h Line 7 Column 0" Caller="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)" Caller-DebugLoc="File riscv_single_cycle.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:41:5" msg_body="Inlining function 'control_unit(ap_uint&lt;7&gt;, ControlSignals&amp;)' into 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)'">
+        <args Callee="control_unit(ap_uint&lt;7&gt;, ControlSignals&amp;)" Callee-DebugLoc="File ./control.h Line 16 Column 0" Caller="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)" Caller-DebugLoc="File riscv_single_cycle.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_DISAGGREGATE" msg_id="214-377" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:21:20" msg_body="Adding 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)::rf' into disaggregation list because there's array-partition pragma applied on the struct field">
+        <args Name="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)::rf"/>
+    </msg>
+    <msg msg_groups="PRAGMA_DISAGGREGATE" msg_id="214-210" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:21:0" msg_body="Disaggregating variable 'riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)::rf'">
+        <args Name="riscv_single_cycle(ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*)::rf"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="riscv_single_cycle.cpp:21:0" msg_body="Applying array_partition to '_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-358" msg_severity="WARNING" msg_loc="./reg_file.h:31:26" msg_body="Array transformation on index using bit extension logic may lead to poor performance. Please use int or long for array index computation to benefit from optimizations."/>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-358" msg_severity="WARNING" msg_loc="./reg_file.h:23:26" msg_body="Array transformation on index using bit extension logic may lead to poor performance. Please use int or long for array index computation to benefit from optimizations."/>
+</xilinx:hls_fe_msgs>
+

@@ -1,0 +1,165 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_single_cycle.cpp' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=imm_gen.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/imm_gen.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=alu.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/alu.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=reg_file.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/reg_file.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=inst_mem.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/inst_mem.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=data_mem.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/data_mem.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=control.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/control.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_defs.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_defs.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_single_cycle.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=tb_riscv.cpp' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/tb_riscv.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=riscv_single_cycle' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7a12tcpg238-2I' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xa7a12t-cpg238-2I'
+INFO: [HLS 200-1465] Applying config ini 'clock=10' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.trace_level=all' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying config ini 'cosim.wave_debug=1' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying config ini 'csim.code_analyzer=1' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(21)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/vitis-comp.json
+INFO: [SIM 211-200] Executing Code Analyzer instead of classic HLS C simulation
+INFO: [HLS 211-200] Compiling source code riscv_single_cycle.cpp as hardware code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/Users/Public/Downloads/MandI_Project/MandI_Project/tb_riscv.cpp as test bench code with instrumentation
+INFO: [HLS 211-200] Compiling source code riscv_single_cycle.cpp as test bench code with instrumentation
+In file included from riscv_single_cycle.cpp:8:
+./control.h:21:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from riscv_single_cycle.cpp:9:
+./imm_gen.h:8:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from riscv_single_cycle.cpp:10:
+./alu.h:12:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from riscv_single_cycle.cpp:11:
+./reg_file.h:22:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from riscv_single_cycle.cpp:11:
+./reg_file.h:30:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from riscv_single_cycle.cpp:12:
+./inst_mem.h:12:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from riscv_single_cycle.cpp:13:
+./data_mem.h:11:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from riscv_single_cycle.cpp:13:
+./data_mem.h:18:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\2025.1\vitis\win64\tools\vcxx\data\autopilot/etc/ap_common.h:139:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+8 warnings generated.
+INFO: [HLS 211-200] Linking hardware code
+INFO: [HLS 211-200] Transforming hardware bitcode
+INFO: [HLS 211-200] Linking executable
+INFO: [HLS 211-200] Computing HLS IR Information
+INFO: [HLS 211-200] Determining source code dependencies
+INFO: [SIM 211-200] Running executable
+=== Starting RISC-V Single Cycle Processor Simulation ===
+Cycle 0 completed.
+Cycle 1 completed.
+Cycle 2 completed.
+Cycle 3 completed.
+Cycle 4 completed.
+Cycle 5 completed.
+Cycle 6 completed.
+Cycle 7 completed.
+Cycle 8 completed.
+Cycle 9 completed.
+Cycle 10 completed.
+Cycle 11 completed.
+=== Simulation Finished ===
+
+Data Memory[0] = 15
+--- Logging error ---
+Traceback (most recent call last):
+  File "logging\__init__.py", line 1103, in emit
+  File "C:\Xilinx\2025.1\Vitis\win64\tools\vcxx\libexec\slxcmd.py", line 22, in write
+    res = self.stream.write(data)
+  File "encodings\cp1252.py", line 19, in encode
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Call stack:
+  File "C:\Xilinx\2025.1\Vitis\win64\tools\vcxx\libexec\slxcmd.py", line 38, in <module>
+    sys.exit(slx.main.main())
+  File "C:\Xilinx\2025.1\win64\tools\vcxx\python\slx\main.py", line 136, in main
+    return args.func(args, logger)
+  File "C:\Xilinx\2025.1\win64\tools\vcxx\python\slx\code_analyzer.py", line 572, in cmd_code_analyzer
+    common.run(
+  File "C:\Xilinx\2025.1\win64\tools\vcxx\python\slx\common.py", line 44, in run
+    return asyncio.get_event_loop().run_until_complete(coroutine)
+  File "asyncio\base_events.py", line 636, in run_until_complete
+  File "asyncio\windows_events.py", line 321, in run_forever
+  File "asyncio\base_events.py", line 603, in run_forever
+  File "asyncio\base_events.py", line 1909, in _run_once
+  File "asyncio\events.py", line 80, in _run
+  File "C:\Xilinx\2025.1\win64\tools\vcxx\python\slx\rule.py", line 954, in _async_tee
+    f(line)
+  File "C:\Xilinx\2025.1\win64\tools\vcxx\python\slx\rule.py", line 889, in log_out_as_stream_write
+    self._logger.log(SUBPROCESS_OUT, msg.rstrip("\r\n"))
+  File "logging\__init__.py", line 1879, in log
+  File "logging\__init__.py", line 1547, in log
+  File "logging\__init__.py", line 1624, in _log
+  File "logging\__init__.py", line 1634, in handle
+  File "logging\__init__.py", line 1696, in callHandlers
+  File "logging\__init__.py", line 968, in handle
+  File "logging\__init__.py", line 1108, in emit
+Message: '\u2705 Test PASSED: MEM[0] correctly = 15'
+Arguments: ()
+
+=== End of Testbench ===
+INFO: [SIM 211-200] Analyzing trace data
+INFO: [SIM 211-208] Running Code Analyzer
+WARNING: [SIM 211-207] Code Analyzer does not display the impact of the pipeline pragma in dataflow regions (C:\Users\Public\Downloads\MandI_Project\MandI_Project:0:0)
+INFO: [SIM 211-210] Code Analyzer finished
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 26.83 seconds; peak allocated memory: 143.758 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 32s

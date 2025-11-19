@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=riscv_single_cycle",
+      "-c",
+      "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp"
+    ],
+    "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp"
+    ],
+    "file": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\tb_riscv.cpp"
+  }
+]

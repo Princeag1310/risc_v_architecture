@@ -1,0 +1,233 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle'.
+INFO: [HLS 200-1611] Setting target device to 'xa7a12t-cpg238-2I'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_single_cycle.cpp' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=imm_gen.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/imm_gen.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=alu.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/alu.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=reg_file.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/reg_file.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=inst_mem.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/inst_mem.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=data_mem.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/data_mem.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=control.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/control.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_defs.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_defs.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_single_cycle.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=tb_riscv.cpp' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/tb_riscv.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=riscv_single_cycle' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7a12tcpg238-2I' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=10' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.trace_level=all' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying config ini 'cosim.wave_debug=1' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying config ini 'csim.code_analyzer=1' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(21)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/vitis-comp.json
+WARNING: [HLS 200-626] This design is unable to schedule all read ports in the first II cycle. The RTL testbench may treat the design as non-pipelined
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "C:/Xilinx/2025.1/Vitis/win64/tools/vcxx/libexec/clang++"
+   Compiling riscv_single_cycle.cpp_pre.cpp.tb.cpp
+   Compiling apatb_riscv_single_cycle.cpp
+   Compiling tb_riscv.cpp_pre.cpp.tb.cpp
+   Compiling apatb_riscv_single_cycle_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+=== Starting RISC-V Single Cycle Processor Simulation ===
+Cycle 0 completed.
+Cycle 1 completed.
+Cycle 2 completed.
+Cycle 3 completed.
+Cycle 4 completed.
+Cycle 5 completed.
+Cycle 6 completed.
+Cycle 7 completed.
+Cycle 8 completed.
+Cycle 9 completed.
+Cycle 10 completed.
+Cycle 11 completed.
+=== Simulation Finished ===
+
+Data Memory[0] = 15
+✅ Test PASSED: MEM[0] correctly = 15
+
+=== End of Testbench ===
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle\hls\sim\verilog>set PATH= 
+
+C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle\hls\sim\verilog>call C:/Xilinx/2025.1/Vivado/bin/xelab xil_defaultlib.apatb_riscv_single_cycle_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj riscv_single_cycle.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib "ieee_proposed=./ieee_proposed" -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./riscv_single_cycle_subsystem  -s riscv_single_cycle -debug all 
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_riscv_single_cycle_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj riscv_single_cycle.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib ieee_proposed=./ieee_proposed -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./riscv_single_cycle_subsystem -s riscv_single_cycle -debug all 
+Multi-threading is on. Using 6 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_riscv_single_cycle_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_control_s_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle_CTRL_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_CTRL_s_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle_DMEM_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_load
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_store
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_read
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_write
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_srl
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_DMEM_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle_IMEM_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_load
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_read
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_srl
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_IMEM_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle_sparsemux_63_5_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module riscv_single_cycle_sparsemux_63_5_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/file_agent/file_agent_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/axivip/axi_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/axivip/axi_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/riscv_single_cycle_subsystem/riscv_single_cycle_subsystem_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/svtb/misc_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/sim/verilog/svtb/sv_module_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sv_module_top
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4468] File : /proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv, Line : 25994, RANDC variable size more than 8 bits. This will be treated as a RAND variable instead.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_sv_module_top_sv
+Compiling package uvm.uvm_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.axi_pkg
+Compiling package xil_defaultlib.riscv_single_cycle_subsystem_pkg
+Compiling package xil_defaultlib.file_agent_pkg
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.riscv_single_cycle_CTRL_s_axi
+Compiling module xil_defaultlib.riscv_single_cycle_control_s_axi
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_st...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_me...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_lo...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_bu...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_bu...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_th...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_wr...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_DMEM_m_axi(C_...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_me...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_lo...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_bu...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_bu...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_sr...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_fi...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi_re...
+Compiling module xil_defaultlib.riscv_single_cycle_IMEM_m_axi(C_...
+Compiling module xil_defaultlib.riscv_single_cycle_sparsemux_63_...
+Compiling module xil_defaultlib.riscv_single_cycle
+Compiling module xil_defaultlib.misc_interface_default
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=64,STRB_WIDTH=...
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=6,STRB_WIDTH=4...
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=4,STRB_WIDTH=4...
+Compiling module xil_defaultlib.sv_module_top
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_riscv_single_cycle_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot riscv_single_cycle
+
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Sun Nov  9 22:04:41 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+start_gui
+INFO: [Common 17-206] Exiting xsim at Sun Nov  9 22:09:51 2025...
+INFO: [COSIM 212-316] Starting C post checking ...
+=== Starting RISC-V Single Cycle Processor Simulation ===
+Cycle 0 completed.
+Cycle 1 completed.
+Cycle 2 completed.
+Cycle 3 completed.
+Cycle 4 completed.
+Cycle 5 completed.
+Cycle 6 completed.
+Cycle 7 completed.
+Cycle 8 completed.
+Cycle 9 completed.
+Cycle 10 completed.
+Cycle 11 completed.
+=== Simulation Finished ===
+
+Data Memory[0] = 15
+✅ Test PASSED: MEM[0] correctly = 15
+
+=== End of Testbench ===
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 2 seconds. Total elapsed time: 436.696 seconds; peak allocated memory: 215.484 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 7m 20s

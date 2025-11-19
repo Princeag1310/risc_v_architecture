@@ -1,0 +1,3 @@
+relativeroot=C:/Users/Public/Downloads/MandI_Project/MandI_Project
+original_argv=--mode hls --csim --config C:\Users\Public\Downloads\MandI_Project\MandI_Project\hls_config.cfg --work_dir riscv_single_cycle 
+

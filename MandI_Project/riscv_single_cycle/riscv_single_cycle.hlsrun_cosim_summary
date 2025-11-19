@@ -1,0 +1,234 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\riscv_single_cycle.hlsrun_cosim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/09/25 22:02:36",
+ "timestampMillis": "1762705956732",
+ "buildStep": {
+  "cmdId": "055d2c3b-f04f-4304-bd43-3304e0e1b215",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\logs\\riscv_single_cycle.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --cosim --config C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\hls_config.cfg --work_dir riscv_single_cycle ",
+  "args": [
+   "--mode",
+   "hls",
+   "--cosim",
+   "--config",
+   "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\hls_config.cfg",
+   "--work_dir",
+   "riscv_single_cycle"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:02:36",
+ "timestampMillis": "1762705956732",
+ "status": {
+  "cmdId": "055d2c3b-f04f-4304-bd43-3304e0e1b215",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960191",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_RTL_COSIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "riscv_single_cycle",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\imm_gen.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\alu.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\reg_file.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\inst_mem.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\data_mem.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\control.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_defs.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960193",
+ "buildStep": {
+  "cmdId": "8a19785f-8a57-45a1-8630-ccb2cbd8e7f2",
+  "name": "",
+  "logFile": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960193",
+ "status": {
+  "cmdId": "8a19785f-8a57-45a1-8630-ccb2cbd8e7f2",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960193",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls\\sim\\report\\riscv_single_cycle_cosim.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_COSIMULATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960194",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960195",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH_COSIM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960195",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_TIMELINE_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:02:40",
+ "timestampMillis": "1762705960196",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_WAVE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:09:54",
+ "timestampMillis": "1762706394695",
+ "status": {
+  "cmdId": "8a19785f-8a57-45a1-8630-ccb2cbd8e7f2",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:09:54",
+ "timestampMillis": "1762706394948",
+ "status": {
+  "cmdId": "055d2c3b-f04f-4304-bd43-3304e0e1b215",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:09:54",
+ "timestampMillis": "1762706394953",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:09:54",
+ "timestampMillis": "1762706394954",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

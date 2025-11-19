@@ -1,0 +1,183 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_single_cycle.cpp' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=imm_gen.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/imm_gen.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=alu.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/alu.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=reg_file.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/reg_file.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=inst_mem.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/inst_mem.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=data_mem.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/data_mem.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=control.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/control.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_defs.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_defs.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=riscv_single_cycle.h' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding design file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=tb_riscv.cpp' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/Public/Downloads/MandI_Project/MandI_Project/tb_riscv.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=riscv_single_cycle' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7a12tcpg238-2I' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xa7a12t-cpg238-2I'
+INFO: [HLS 200-1465] Applying config ini 'clock=10' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.trace_level=all' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying config ini 'cosim.wave_debug=1' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying config ini 'csim.code_analyzer=1' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(21)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/Public/Downloads/MandI_Project/MandI_Project/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 4.034 seconds; current allocated memory: 145.238 MB.
+INFO: [HLS 200-10] Analyzing design file 'riscv_single_cycle.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 6.753 seconds; current allocated memory: 147.699 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 7,304 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 325 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 247 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 248 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 238 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 332 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 329 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 340 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 342 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Users/Public/Downloads/MandI_Project/MandI_Project/riscv_single_cycle/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-131] Inlining function 'RegFile::write(ap_uint<5>, ap_uint<32>)' into 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)' (riscv_single_cycle.cpp:72:12)
+INFO: [HLS 214-131] Inlining function 'DataMem::write(ap_uint<32>*, ap_uint<32>, ap_uint<32>)' into 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)' (riscv_single_cycle.cpp:64:17)
+INFO: [HLS 214-131] Inlining function 'DataMem::read(ap_uint<32>*, ap_uint<32>) const' into 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)' (riscv_single_cycle.cpp:62:28)
+INFO: [HLS 214-131] Inlining function 'alu_execute(ap_uint<7>, ap_uint<3>, ap_uint<7>, ap_uint<32>, ap_uint<32>)' into 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)' (riscv_single_cycle.cpp:55:22)
+INFO: [HLS 214-131] Inlining function 'RegFile::read(ap_uint<5>) const' into 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)' (riscv_single_cycle.cpp:53:21)
+INFO: [HLS 214-131] Inlining function 'imm_gen(ap_uint<32>)' into 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)' (riscv_single_cycle.cpp:47:15)
+INFO: [HLS 214-131] Inlining function 'control_unit(ap_uint<7>, ControlSignals&)' into 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)' (riscv_single_cycle.cpp:45:5)
+INFO: [HLS 214-377] Adding 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)::rf' into disaggregation list because there's array-partition pragma applied on the struct field (riscv_single_cycle.cpp:25:20)
+INFO: [HLS 214-210] Disaggregating variable 'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)::rf' (riscv_single_cycle.cpp:25:0)
+Resolution: For help on HLS 214-210 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=214-210.html
+INFO: [HLS 214-248] Applying array_partition to '_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf': Complete partitioning on dimension 1. (riscv_single_cycle.cpp:25:0)
+WARNING: [HLS 214-358] Array transformation on index using bit extension logic may lead to poor performance. Please use int or long for array index computation to benefit from optimizations. (./reg_file.h:31:26)
+WARNING: [HLS 214-358] Array transformation on index using bit extension logic may lead to poor performance. Please use int or long for array index computation to benefit from optimizations. (./reg_file.h:23:26)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 8.672 seconds; current allocated memory: 149.734 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.005 seconds; current allocated memory: 149.734 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.116 seconds; current allocated memory: 154.672 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.122 seconds; current allocated memory: 157.324 MB.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (riscv_single_cycle.cpp:19:9) to (riscv_single_cycle.cpp:61:9) in function 'riscv_single_cycle'... converting 45 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (riscv_single_cycle.cpp:81:5) to (riscv_single_cycle.cpp:100:1) in function 'riscv_single_cycle'... converting 6 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.257 seconds; current allocated memory: 180.262 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.212 seconds; current allocated memory: 180.273 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'riscv_single_cycle' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'riscv_single_cycle' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining function 'riscv_single_cycle'.
+WARNING: [HLS 200-880] The II Violation in module 'riscv_single_cycle' (function 'riscv_single_cycle'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 0) between 'store' operation 0 bit ('pc_write_ln99', riscv_single_cycle.cpp:99) of variable 'add_ln99', riscv_single_cycle.cpp:99 on static variable 'pc' and 'load' operation 32 bit ('pc_load', riscv_single_cycle.cpp:32) on static variable 'pc'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'riscv_single_cycle' (function 'riscv_single_cycle'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 0) between 'store' operation 0 bit ('pc_write_ln99', riscv_single_cycle.cpp:99) of variable 'add_ln99', riscv_single_cycle.cpp:99 on static variable 'pc' and 'load' operation 32 bit ('pc_load', riscv_single_cycle.cpp:32) on static variable 'pc'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'riscv_single_cycle' (function 'riscv_single_cycle'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 0) between 'store' operation 0 bit ('pc_write_ln99', riscv_single_cycle.cpp:99) of variable 'add_ln99', riscv_single_cycle.cpp:99 on static variable 'pc' and 'load' operation 32 bit ('pc_load', riscv_single_cycle.cpp:32) on static variable 'pc'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'riscv_single_cycle' (function 'riscv_single_cycle'): Unable to enforce a carried dependence constraint (II = 4, distance = 1, offset = 0) between 'store' operation 0 bit ('pc_write_ln99', riscv_single_cycle.cpp:99) of variable 'add_ln99', riscv_single_cycle.cpp:99 on static variable 'pc' and 'load' operation 32 bit ('pc_load', riscv_single_cycle.cpp:32) on static variable 'pc'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-887] Cannot meet target clock period from 'add' operation 64 bit ('add_ln32', riscv_single_cycle.cpp:32) to bus request operation ('inst_word_req', riscv_single_cycle.cpp:32) on port 'IMEM' (riscv_single_cycle.cpp:32) (combination delay: 10.298 ns) to honor II or Latency constraint in region 'riscv_single_cycle'.
+Resolution: For help on HLS 200-887 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+WARNING: [HLS 200-880] The II Violation in module 'riscv_single_cycle' (function 'riscv_single_cycle'): Unable to enforce a carried dependence constraint (II = 7, distance = 1, offset = 0) between 'store' operation 0 bit ('pc_write_ln99', riscv_single_cycle.cpp:99) of variable 'add_ln99', riscv_single_cycle.cpp:99 on static variable 'pc' and 'load' operation 32 bit ('pc_load', riscv_single_cycle.cpp:32) on static variable 'pc'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-887] Cannot meet target clock period from bus read operation ('inst_word', riscv_single_cycle.cpp:32) on port 'IMEM' (riscv_single_cycle.cpp:32) to bus request operation ('mem_data_req', ./data_mem.h:13->riscv_single_cycle.cpp:62) on port 'DMEM' (./data_mem.h:13->riscv_single_cycle.cpp:62) (combination delay: 27.9807 ns) to honor II or Latency constraint in region 'riscv_single_cycle'.
+Resolution: For help on HLS 200-887 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-887.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 8, Depth = 17, function 'riscv_single_cycle'
+WARNING: [HLS 200-871] Estimated clock period (27.981 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'riscv_single_cycle' consists of the following:
+	bus read operation ('inst_word', riscv_single_cycle.cpp:32) on port 'IMEM' (riscv_single_cycle.cpp:32) [59]  (7.300 ns)
+	'sparsemux' operation 32 bit ('tmp_6', ./reg_file.h:25->riscv_single_cycle.cpp:53) [156]  (2.567 ns)
+	multiplexor before 'phi' operation 32 bit ('rdata2', ./reg_file.h:25->riscv_single_cycle.cpp:53) with incoming values : ('tmp_6', ./reg_file.h:25->riscv_single_cycle.cpp:53) [159]  (1.324 ns)
+	'phi' operation 32 bit ('rdata2', ./reg_file.h:25->riscv_single_cycle.cpp:53) with incoming values : ('tmp_6', ./reg_file.h:25->riscv_single_cycle.cpp:53) [159]  (0.000 ns)
+	'select' operation 32 bit ('alu_in2', riscv_single_cycle.cpp:54) [160]  (0.773 ns)
+	'shl' operation 32 bit ('res', ./alu.h:28->riscv_single_cycle.cpp:55) [239]  (3.308 ns)
+	multiplexor before 'phi' operation 32 bit ('res') with incoming values : ('res', ./alu.h:69->riscv_single_cycle.cpp:55) ('res', ./alu.h:66->riscv_single_cycle.cpp:55) ('res', ./alu.h:51->riscv_single_cycle.cpp:55) ('res', ./alu.h:50->riscv_single_cycle.cpp:55) ('res', ./alu.h:49->riscv_single_cycle.cpp:55) ('res', ./alu.h:48->riscv_single_cycle.cpp:55) ('zext_ln47', ./alu.h:47->riscv_single_cycle.cpp:55) ('zext_ln46', ./alu.h:46->riscv_single_cycle.cpp:55) ('res', ./alu.h:45->riscv_single_cycle.cpp:55) ('res', ./alu.h:54->riscv_single_cycle.cpp:55) ('res', ./alu.h:53->riscv_single_cycle.cpp:55) ('res', ./alu.h:72->riscv_single_cycle.cpp:55) ('res', ./alu.h:36->riscv_single_cycle.cpp:55) ('res', ./alu.h:34->riscv_single_cycle.cpp:55) ('res', ./alu.h:33->riscv_single_cycle.cpp:55) ('res', ./alu.h:31->riscv_single_cycle.cpp:55) ('zext_ln30', ./alu.h:30->riscv_single_cycle.cpp:55) ('zext_ln29', ./alu.h:29->riscv_single_cycle.cpp:55) ('res', ./alu.h:28->riscv_single_cycle.cpp:55) ('res', ./alu.h:25->riscv_single_cycle.cpp:55) ('res', ./alu.h:37->riscv_single_cycle.cpp:55) [251]  (2.410 ns)
+	'phi' operation 32 bit ('res') with incoming values : ('res', ./alu.h:69->riscv_single_cycle.cpp:55) ('res', ./alu.h:66->riscv_single_cycle.cpp:55) ('res', ./alu.h:51->riscv_single_cycle.cpp:55) ('res', ./alu.h:50->riscv_single_cycle.cpp:55) ('res', ./alu.h:49->riscv_single_cycle.cpp:55) ('res', ./alu.h:48->riscv_single_cycle.cpp:55) ('zext_ln47', ./alu.h:47->riscv_single_cycle.cpp:55) ('zext_ln46', ./alu.h:46->riscv_single_cycle.cpp:55) ('res', ./alu.h:45->riscv_single_cycle.cpp:55) ('res', ./alu.h:54->riscv_single_cycle.cpp:55) ('res', ./alu.h:53->riscv_single_cycle.cpp:55) ('res', ./alu.h:72->riscv_single_cycle.cpp:55) ('res', ./alu.h:36->riscv_single_cycle.cpp:55) ('res', ./alu.h:34->riscv_single_cycle.cpp:55) ('res', ./alu.h:33->riscv_single_cycle.cpp:55) ('res', ./alu.h:31->riscv_single_cycle.cpp:55) ('zext_ln30', ./alu.h:30->riscv_single_cycle.cpp:55) ('zext_ln29', ./alu.h:29->riscv_single_cycle.cpp:55) ('res', ./alu.h:28->riscv_single_cycle.cpp:55) ('res', ./alu.h:25->riscv_single_cycle.cpp:55) ('res', ./alu.h:37->riscv_single_cycle.cpp:55) [251]  (0.000 ns)
+	'add' operation 64 bit ('add_ln13', ./data_mem.h:13->riscv_single_cycle.cpp:62) [273]  (2.998 ns)
+	'getelementptr' operation 32 bit ('DMEM_addr', ./data_mem.h:13->riscv_single_cycle.cpp:62) [276]  (0.000 ns)
+	bus request operation ('mem_data_req', ./data_mem.h:13->riscv_single_cycle.cpp:62) on port 'DMEM' (./data_mem.h:13->riscv_single_cycle.cpp:62) [277]  (7.300 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.201 seconds; current allocated memory: 182.199 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.089 seconds; current allocated memory: 183.367 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'riscv_single_cycle' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'riscv_single_cycle/IMEM' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'riscv_single_cycle/DMEM' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'riscv_single_cycle/imem_r' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'riscv_single_cycle/dmem_r' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'riscv_single_cycle' to 's_axilite & ap_ctrl_hs'.
+WARNING: [RTGEN 206-101] Register 'pc' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'riscv_single_cycle_ap_uint_32_ap_uint_32_rf_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_14' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_15' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_16' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_17' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_18' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_19' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_20' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_21' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_22' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_23' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_24' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_25' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_26' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_27' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_28' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_29' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_30' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf_31' is power-on initialization.
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'riscv_single_cycle' pipeline 'riscv_single_cycle' pipeline type 'function pipeline'
+INFO: [RTGEN 206-100] Bundling port 'return' to AXI-Lite port CTRL.
+INFO: [RTGEN 206-100] Bundling port 'imem_r' and 'dmem_r' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_63_5_32_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'riscv_single_cycle'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.055 seconds; current allocated memory: 188.020 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.363 seconds; current allocated memory: 196.801 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.231 seconds; current allocated memory: 202.879 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for riscv_single_cycle.
+INFO: [VLOG 209-307] Generating Verilog RTL for riscv_single_cycle.
+INFO: [HLS 200-789] **** Estimated Fmax: 35.74 MHz
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 2 seconds. Total elapsed time: 30.121 seconds; peak allocated memory: 202.934 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 34s

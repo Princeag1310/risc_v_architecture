@@ -1,0 +1,6 @@
+riscv_single_cycle_sparsemux_63_5_32_1_1
+riscv_single_cycle_IMEM_m_axi
+riscv_single_cycle_DMEM_m_axi
+riscv_single_cycle_CTRL_s_axi
+riscv_single_cycle_control_s_axi
+riscv_single_cycle

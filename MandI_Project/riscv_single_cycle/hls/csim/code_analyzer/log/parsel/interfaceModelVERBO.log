@@ -1,0 +1,2 @@
+interfaceModel::INFOR: interfaceModel:0:0: note: Applying interface constraints on the variable imem which has the interface type axi
+interfaceModel::INFOR: interfaceModel:0:0: note: Applying interface constraints on the variable dmem which has the interface type axi

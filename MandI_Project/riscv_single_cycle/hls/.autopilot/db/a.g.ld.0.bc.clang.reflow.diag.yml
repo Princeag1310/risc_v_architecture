@@ -1,0 +1,196 @@
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 68, Column: 12 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'RegFile::write(ap_uint<5>, ap_uint<32>)'
+    DebugLoc:        { File: ./reg_file.h, Line: 29, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 60, Column: 17 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'DataMem::write(ap_uint<32>*, ap_uint<32>, ap_uint<32>)'
+    DebugLoc:        { File: ./data_mem.h, Line: 17, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 58, Column: 28 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'DataMem::read(ap_uint<32>*, ap_uint<32>) const'
+    DebugLoc:        { File: ./data_mem.h, Line: 10, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 51, Column: 22 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'alu_execute(ap_uint<7>, ap_uint<3>, ap_uint<7>, ap_uint<32>, ap_uint<32>)'
+    DebugLoc:        { File: ./alu.h, Line: 11, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 49, Column: 21 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'RegFile::read(ap_uint<5>) const'
+    DebugLoc:        { File: ./reg_file.h, Line: 21, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 43, Column: 15 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'imm_gen(ap_uint<32>)'
+    DebugLoc:        { File: ./imm_gen.h, Line: 7, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 41, Column: 5 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'control_unit(ap_uint<7>, ControlSignals&)'
+    DebugLoc:        { File: ./control.h, Line: 16, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 21, Column: 20 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - Callee:          'RegFile::RegFile()'
+    DebugLoc:        { File: ./reg_file.h, Line: 11, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-reg2mem-ssa
+Name:            DisaggrReason
+DebugLoc:        { File: ./reg_file.h, Line: 12, Column: 9 }
+Function:        _ZN7RegFileC2Ev
+Args:            
+  - String:          'Adding '''
+  - Name:            'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)::rf'
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrReason
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 21, Column: 20 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Adding '''
+  - Name:            'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)::rf'
+  - String:          ''' into disaggregation list because there''s '
+  - String:          array-partition pragma applied on the struct field
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 21, Column: 0 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)::rf'
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_riscv_single_cycle_ir
+Args:            
+  - Callee:          'riscv_single_cycle(ap_uint<32>*, ap_uint<32>*)'
+    DebugLoc:        { File: riscv_single_cycle.cpp, Line: 11, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_riscv_single_cycle_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: riscv_single_cycle.cpp, Line: 21, Column: 0 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZZ18riscv_single_cycleP7ap_uintILi32EES1_E2rf
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Failure
+Pass:            reflow-array-partition
+Name:            WarnArrayXFORMOnIndexCast
+DebugLoc:        { File: ./reg_file.h, Line: 31, Column: 26 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          Array transformation on index using bit extension logic may lead to poor performance. Please use int or long for array index computation to benefit from optimizations.
+...
+--- !Failure
+Pass:            reflow-array-partition
+Name:            WarnArrayXFORMOnIndexCast
+DebugLoc:        { File: ./reg_file.h, Line: 23, Column: 26 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          Array transformation on index using bit extension logic may lead to poor performance. Please use int or long for array index computation to benefit from optimizations.
+...
+--- !Failure
+Pass:            reflow-array-partition
+Name:            WarnArrayXFORMOnIndexCast
+DebugLoc:        { File: ./reg_file.h, Line: 23, Column: 26 }
+Function:        _Z18riscv_single_cycleP7ap_uintILi32EES1_
+Args:            
+  - String:          Array transformation on index using bit extension logic may lead to poor performance. Please use int or long for array index computation to benefit from optimizations.
+...

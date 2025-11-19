@@ -1,0 +1,176 @@
+11/03/25 23:15:48: Running xcd server. This server was built by gradle.
+11/03/25 23:15:48: Server was asked to start on port: '51521'
+11/03/25 23:15:48: Server is using token UUID: 'edd7236f-b8dc-11f0-93bf-ec63d7d3c0f1'
+11/03/25 23:15:48: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:15:48: Attempting to start server on port '51521'
+11/03/25 23:15:48: Running Dispatch Server
+11/03/25 23:15:48: Version 2.2.0
+11/03/25 23:15:48: Dispatch Server: Accepted socket connection from client
+11/03/25 23:15:48: Starting Socket connection
+11/03/25 23:15:48: EXCHANGE_TOKEN received, server token: edd7236f-b8dc-11f0-93bf-ec63d7d3c0f1, passed token: edd7236f-b8dc-11f0-93bf-ec63d7d3c0f1
+11/03/25 23:15:48: SESSION_MGR: creating session with session uuid: '4f89b4e9-da85-4e42-9972-df8a827a7979' and name 'Code Analyzer'
+11/03/25 23:15:48: KERNEL_SVC: creating session with uuid: '4f89b4e9-da85-4e42-9972-df8a827a7979' and name 'Code Analyzer'
+11/03/25 23:15:48: GUIDANCE_SMGR: creating guidance session with uuid: '4f89b4e9-da85-4e42-9972-df8a827a7979' and name 'Code Analyzer'
+11/03/25 23:16:09: SESSION_MGR: closing session for UUID '4f89b4e9-da85-4e42-9972-df8a827a7979' with name ''
+11/03/25 23:16:09: KERNEL_SVC: closing session for UUID '4f89b4e9-da85-4e42-9972-df8a827a7979' with name ''
+11/03/25 23:16:09: GUIDANCE_SMGR: closing session for UUID '4f89b4e9-da85-4e42-9972-df8a827a7979' with name ''
+11/03/25 23:16:09: STOP_SERVER received, server token: edd7236f-b8dc-11f0-93bf-ec63d7d3c0f1, passed token: edd7236f-b8dc-11f0-93bf-ec63d7d3c0f1
+11/03/25 23:16:09: Socket received request to stop server.
+11/03/25 23:16:09: Dispatch Server: do_await_stop
+11/03/25 23:16:09: SERVER: destructor for server bound to port 51521
+11/03/25 23:16:09: Server exiting with status 0.
+11/03/25 23:16:09: Closing log file.
+11/03/25 23:18:01: Running xcd server. This server was built by gradle.
+11/03/25 23:18:01: Server was asked to start on port: '51568'
+11/03/25 23:18:01: Server is using token UUID: '3d177924-b8dd-11f0-8a5d-ec63d7d3c0f1'
+11/03/25 23:18:01: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:18:01: Attempting to start server on port '51568'
+11/03/25 23:18:01: Running Dispatch Server
+11/03/25 23:18:01: Version 2.2.0
+11/03/25 23:18:01: Dispatch Server: Accepted socket connection from client
+11/03/25 23:18:01: Starting Socket connection
+11/03/25 23:18:01: EXCHANGE_TOKEN received, server token: 3d177924-b8dd-11f0-8a5d-ec63d7d3c0f1, passed token: 3d177924-b8dd-11f0-8a5d-ec63d7d3c0f1
+11/03/25 23:18:01: SESSION_MGR: creating session with session uuid: '6751239f-ca17-43f9-ba7e-92374f913805' and name 'Code Analyzer'
+11/03/25 23:18:01: KERNEL_SVC: creating session with uuid: '6751239f-ca17-43f9-ba7e-92374f913805' and name 'Code Analyzer'
+11/03/25 23:18:01: GUIDANCE_SMGR: creating guidance session with uuid: '6751239f-ca17-43f9-ba7e-92374f913805' and name 'Code Analyzer'
+11/03/25 23:18:15: SESSION_MGR: closing session for UUID '6751239f-ca17-43f9-ba7e-92374f913805' with name ''
+11/03/25 23:18:15: KERNEL_SVC: closing session for UUID '6751239f-ca17-43f9-ba7e-92374f913805' with name ''
+11/03/25 23:18:15: GUIDANCE_SMGR: closing session for UUID '6751239f-ca17-43f9-ba7e-92374f913805' with name ''
+11/03/25 23:18:15: STOP_SERVER received, server token: 3d177924-b8dd-11f0-8a5d-ec63d7d3c0f1, passed token: 3d177924-b8dd-11f0-8a5d-ec63d7d3c0f1
+11/03/25 23:18:15: Socket received request to stop server.
+11/03/25 23:18:15: Dispatch Server: do_await_stop
+11/03/25 23:18:15: SERVER: destructor for server bound to port 51568
+11/03/25 23:18:15: Server exiting with status 0.
+11/03/25 23:18:15: Closing log file.
+11/03/25 23:36:17: Running xcd server. This server was built by gradle.
+11/03/25 23:36:17: Server was asked to start on port: '59018'
+11/03/25 23:36:17: Server is using token UUID: 'cac9135c-b8df-11f0-8687-ec63d7d3c0f1'
+11/03/25 23:36:17: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:36:17: Attempting to start server on port '59018'
+11/03/25 23:36:17: Running Dispatch Server
+11/03/25 23:36:17: Version 2.2.0
+11/03/25 23:36:17: Dispatch Server: Accepted socket connection from client
+11/03/25 23:36:17: Starting Socket connection
+11/03/25 23:36:17: EXCHANGE_TOKEN received, server token: cac9135c-b8df-11f0-8687-ec63d7d3c0f1, passed token: cac9135c-b8df-11f0-8687-ec63d7d3c0f1
+11/03/25 23:36:17: SESSION_MGR: creating session with session uuid: '2da90946-99b8-4b82-8fe5-1e511a5af6af' and name 'Code Analyzer'
+11/03/25 23:36:17: KERNEL_SVC: creating session with uuid: '2da90946-99b8-4b82-8fe5-1e511a5af6af' and name 'Code Analyzer'
+11/03/25 23:36:17: GUIDANCE_SMGR: creating guidance session with uuid: '2da90946-99b8-4b82-8fe5-1e511a5af6af' and name 'Code Analyzer'
+11/03/25 23:36:28: SESSION_MGR: closing session for UUID '2da90946-99b8-4b82-8fe5-1e511a5af6af' with name ''
+11/03/25 23:36:28: KERNEL_SVC: closing session for UUID '2da90946-99b8-4b82-8fe5-1e511a5af6af' with name ''
+11/03/25 23:36:28: GUIDANCE_SMGR: closing session for UUID '2da90946-99b8-4b82-8fe5-1e511a5af6af' with name ''
+11/03/25 23:36:28: STOP_SERVER received, server token: cac9135c-b8df-11f0-8687-ec63d7d3c0f1, passed token: cac9135c-b8df-11f0-8687-ec63d7d3c0f1
+11/03/25 23:36:28: Socket received request to stop server.
+11/03/25 23:36:28: Dispatch Server: do_await_stop
+11/03/25 23:36:28: SERVER: destructor for server bound to port 59018
+11/03/25 23:36:28: Server exiting with status 0.
+11/03/25 23:36:28: Closing log file.
+11/09/25 22:00:45: Running xcd server. This server was built by gradle.
+11/09/25 22:00:45: Server was asked to start on port: '55349'
+11/09/25 22:00:45: Server is using token UUID: '6f47b2aa-bd89-11f0-8e02-ec63d7d3c0f1'
+11/09/25 22:00:45: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:00:45: Attempting to start server on port '55349'
+11/09/25 22:00:45: Running Dispatch Server
+11/09/25 22:00:45: Version 2.2.0
+11/09/25 22:00:46: Dispatch Server: Accepted socket connection from client
+11/09/25 22:00:46: Starting Socket connection
+11/09/25 22:00:46: EXCHANGE_TOKEN received, server token: 6f47b2aa-bd89-11f0-8e02-ec63d7d3c0f1, passed token: 6f47b2aa-bd89-11f0-8e02-ec63d7d3c0f1
+11/09/25 22:00:46: SESSION_MGR: creating session with session uuid: '2f92b80c-8b8f-4ace-973f-9884863f63f9' and name 'Code Analyzer'
+11/09/25 22:00:46: KERNEL_SVC: creating session with uuid: '2f92b80c-8b8f-4ace-973f-9884863f63f9' and name 'Code Analyzer'
+11/09/25 22:00:46: GUIDANCE_SMGR: creating guidance session with uuid: '2f92b80c-8b8f-4ace-973f-9884863f63f9' and name 'Code Analyzer'
+11/09/25 22:01:04: SESSION_MGR: closing session for UUID '2f92b80c-8b8f-4ace-973f-9884863f63f9' with name ''
+11/09/25 22:01:04: KERNEL_SVC: closing session for UUID '2f92b80c-8b8f-4ace-973f-9884863f63f9' with name ''
+11/09/25 22:01:04: GUIDANCE_SMGR: closing session for UUID '2f92b80c-8b8f-4ace-973f-9884863f63f9' with name ''
+11/09/25 22:01:04: STOP_SERVER received, server token: 6f47b2aa-bd89-11f0-8e02-ec63d7d3c0f1, passed token: 6f47b2aa-bd89-11f0-8e02-ec63d7d3c0f1
+11/09/25 22:01:04: Socket received request to stop server.
+11/09/25 22:01:04: Dispatch Server: do_await_stop
+11/09/25 22:01:04: SERVER: destructor for server bound to port 55349
+11/09/25 22:01:04: Server exiting with status 0.
+11/09/25 22:01:04: Closing log file.
+11/09/25 22:37:15: Running xcd server. This server was built by gradle.
+11/09/25 22:37:15: Server was asked to start on port: '55925'
+11/09/25 22:37:15: Server is using token UUID: '8a1752b4-bd8e-11f0-a1ef-ec63d7d3c0f1'
+11/09/25 22:37:15: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:37:15: Attempting to start server on port '55925'
+11/09/25 22:37:15: Running Dispatch Server
+11/09/25 22:37:15: Version 2.2.0
+11/09/25 22:37:15: Dispatch Server: Accepted socket connection from client
+11/09/25 22:37:15: Starting Socket connection
+11/09/25 22:37:15: EXCHANGE_TOKEN received, server token: 8a1752b4-bd8e-11f0-a1ef-ec63d7d3c0f1, passed token: 8a1752b4-bd8e-11f0-a1ef-ec63d7d3c0f1
+11/09/25 22:37:15: SESSION_MGR: creating session with session uuid: 'b6374a1e-a058-41bf-a4b1-abd85153ab3d' and name 'Code Analyzer'
+11/09/25 22:37:15: KERNEL_SVC: creating session with uuid: 'b6374a1e-a058-41bf-a4b1-abd85153ab3d' and name 'Code Analyzer'
+11/09/25 22:37:15: GUIDANCE_SMGR: creating guidance session with uuid: 'b6374a1e-a058-41bf-a4b1-abd85153ab3d' and name 'Code Analyzer'
+11/09/25 22:37:16: SESSION_MGR: closing session for UUID 'b6374a1e-a058-41bf-a4b1-abd85153ab3d' with name ''
+11/09/25 22:37:16: KERNEL_SVC: closing session for UUID 'b6374a1e-a058-41bf-a4b1-abd85153ab3d' with name ''
+11/09/25 22:37:16: GUIDANCE_SMGR: closing session for UUID 'b6374a1e-a058-41bf-a4b1-abd85153ab3d' with name ''
+11/09/25 22:37:16: STOP_SERVER received, server token: 8a1752b4-bd8e-11f0-a1ef-ec63d7d3c0f1, passed token: 8a1752b4-bd8e-11f0-a1ef-ec63d7d3c0f1
+11/09/25 22:37:16: Socket received request to stop server.
+11/09/25 22:37:16: Dispatch Server: do_await_stop
+11/09/25 22:37:16: SERVER: destructor for server bound to port 55925
+11/09/25 22:37:16: Server exiting with status 0.
+11/09/25 22:37:16: Closing log file.
+11/09/25 22:38:55: Running xcd server. This server was built by gradle.
+11/09/25 22:38:55: Server was asked to start on port: '55434'
+11/09/25 22:38:55: Server is using token UUID: 'c5781d06-bd8e-11f0-b093-ec63d7d3c0f1'
+11/09/25 22:38:55: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:38:55: Attempting to start server on port '55434'
+11/09/25 22:38:55: Running Dispatch Server
+11/09/25 22:38:55: Version 2.2.0
+11/09/25 22:38:55: Dispatch Server: Accepted socket connection from client
+11/09/25 22:38:55: Starting Socket connection
+11/09/25 22:38:55: EXCHANGE_TOKEN received, server token: c5781d06-bd8e-11f0-b093-ec63d7d3c0f1, passed token: c5781d06-bd8e-11f0-b093-ec63d7d3c0f1
+11/09/25 22:38:55: SESSION_MGR: creating session with session uuid: '16b73bf1-1b16-40ae-a226-5fd65f2c2db4' and name 'Code Analyzer'
+11/09/25 22:38:55: KERNEL_SVC: creating session with uuid: '16b73bf1-1b16-40ae-a226-5fd65f2c2db4' and name 'Code Analyzer'
+11/09/25 22:38:55: GUIDANCE_SMGR: creating guidance session with uuid: '16b73bf1-1b16-40ae-a226-5fd65f2c2db4' and name 'Code Analyzer'
+11/09/25 22:38:55: SESSION_MGR: closing session for UUID '16b73bf1-1b16-40ae-a226-5fd65f2c2db4' with name ''
+11/09/25 22:38:55: KERNEL_SVC: closing session for UUID '16b73bf1-1b16-40ae-a226-5fd65f2c2db4' with name ''
+11/09/25 22:38:55: GUIDANCE_SMGR: closing session for UUID '16b73bf1-1b16-40ae-a226-5fd65f2c2db4' with name ''
+11/09/25 22:38:55: STOP_SERVER received, server token: c5781d06-bd8e-11f0-b093-ec63d7d3c0f1, passed token: c5781d06-bd8e-11f0-b093-ec63d7d3c0f1
+11/09/25 22:38:55: Socket received request to stop server.
+11/09/25 22:38:55: Dispatch Server: do_await_stop
+11/09/25 22:38:55: SERVER: destructor for server bound to port 55434
+11/09/25 22:38:55: Server exiting with status 0.
+11/09/25 22:38:55: Closing log file.
+11/19/25 16:39:27: Running xcd server. This server was built by gradle.
+11/19/25 16:39:27: Server was asked to start on port: '52934'
+11/19/25 16:39:27: Server is using token UUID: '364de204-c538-11f0-8dbf-ec63d7d3c0f1'
+11/19/25 16:39:27: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/19/25 16:39:27: Attempting to start server on port '52934'
+11/19/25 16:39:27: Running Dispatch Server
+11/19/25 16:39:27: Version 2.2.0
+11/19/25 16:39:27: Dispatch Server: Accepted socket connection from client
+11/19/25 16:39:27: Starting Socket connection
+11/19/25 16:39:27: EXCHANGE_TOKEN received, server token: 364de204-c538-11f0-8dbf-ec63d7d3c0f1, passed token: 364de204-c538-11f0-8dbf-ec63d7d3c0f1
+11/19/25 16:39:27: SESSION_MGR: creating session with session uuid: 'ef6deec9-80c2-461e-9b97-9d84874ede64' and name 'Code Analyzer'
+11/19/25 16:39:27: KERNEL_SVC: creating session with uuid: 'ef6deec9-80c2-461e-9b97-9d84874ede64' and name 'Code Analyzer'
+11/19/25 16:39:27: GUIDANCE_SMGR: creating guidance session with uuid: 'ef6deec9-80c2-461e-9b97-9d84874ede64' and name 'Code Analyzer'
+11/19/25 16:39:29: SESSION_MGR: closing session for UUID 'ef6deec9-80c2-461e-9b97-9d84874ede64' with name ''
+11/19/25 16:39:29: KERNEL_SVC: closing session for UUID 'ef6deec9-80c2-461e-9b97-9d84874ede64' with name ''
+11/19/25 16:39:29: GUIDANCE_SMGR: closing session for UUID 'ef6deec9-80c2-461e-9b97-9d84874ede64' with name ''
+11/19/25 16:39:29: STOP_SERVER received, server token: 364de204-c538-11f0-8dbf-ec63d7d3c0f1, passed token: 364de204-c538-11f0-8dbf-ec63d7d3c0f1
+11/19/25 16:39:29: Socket received request to stop server.
+11/19/25 16:39:29: Dispatch Server: do_await_stop
+11/19/25 16:39:29: SERVER: destructor for server bound to port 52934
+11/19/25 16:39:29: Server exiting with status 0.
+11/19/25 16:39:29: Closing log file.
+11/19/25 16:44:56: Running xcd server. This server was built by gradle.
+11/19/25 16:44:56: Server was asked to start on port: '51405'
+11/19/25 16:44:56: Server is using token UUID: 'fa689061-c538-11f0-9614-ec63d7d3c0f1'
+11/19/25 16:44:56: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/19/25 16:44:56: Attempting to start server on port '51405'
+11/19/25 16:44:56: Running Dispatch Server
+11/19/25 16:44:56: Version 2.2.0
+11/19/25 16:44:56: Dispatch Server: Accepted socket connection from client
+11/19/25 16:44:56: Starting Socket connection
+11/19/25 16:44:56: EXCHANGE_TOKEN received, server token: fa689061-c538-11f0-9614-ec63d7d3c0f1, passed token: fa689061-c538-11f0-9614-ec63d7d3c0f1
+11/19/25 16:44:56: SESSION_MGR: creating session with session uuid: 'f89f5b51-5eb6-49b2-92d6-6938ca733ac0' and name 'Code Analyzer'
+11/19/25 16:44:56: KERNEL_SVC: creating session with uuid: 'f89f5b51-5eb6-49b2-92d6-6938ca733ac0' and name 'Code Analyzer'
+11/19/25 16:44:56: GUIDANCE_SMGR: creating guidance session with uuid: 'f89f5b51-5eb6-49b2-92d6-6938ca733ac0' and name 'Code Analyzer'
+11/19/25 16:45:07: SESSION_MGR: closing session for UUID 'f89f5b51-5eb6-49b2-92d6-6938ca733ac0' with name ''
+11/19/25 16:45:07: KERNEL_SVC: closing session for UUID 'f89f5b51-5eb6-49b2-92d6-6938ca733ac0' with name ''
+11/19/25 16:45:07: GUIDANCE_SMGR: closing session for UUID 'f89f5b51-5eb6-49b2-92d6-6938ca733ac0' with name ''
+11/19/25 16:45:07: STOP_SERVER received, server token: fa689061-c538-11f0-9614-ec63d7d3c0f1, passed token: fa689061-c538-11f0-9614-ec63d7d3c0f1
+11/19/25 16:45:07: Socket received request to stop server.
+11/19/25 16:45:07: Dispatch Server: do_await_stop
+11/19/25 16:45:07: SERVER: destructor for server bound to port 51405
+11/19/25 16:45:07: Server exiting with status 0.
+11/19/25 16:45:07: Closing log file.

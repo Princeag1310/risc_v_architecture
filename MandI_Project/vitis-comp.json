@@ -1,0 +1,13 @@
+{
+  "name": "MandI_Project",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "riscv_single_cycle"
+  },
+  "useSysrootToolchain": false,
+  "template": "empty_hls_component"
+}

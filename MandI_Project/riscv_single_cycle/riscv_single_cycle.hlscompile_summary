@@ -1,0 +1,253 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\riscv_single_cycle.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/09/25 22:01:24",
+ "timestampMillis": "1762705884492",
+ "buildStep": {
+  "cmdId": "2d85648f-4ea0-4228-a143-aeb79b0ac048",
+  "name": "v++",
+  "logFile": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\logs\\riscv_single_cycle.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\hls_config.cfg --work_dir riscv_single_cycle ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\hls_config.cfg",
+   "--work_dir",
+   "riscv_single_cycle"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\hls_config.cfg",
+    "content": "part=xa7a12tcpg238-2I\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nsyn.top=riscv_single_cycle\nclock=10\ntb.file=tb_riscv.cpp\nsyn.file=riscv_single_cycle.cpp\nsyn.file=imm_gen.h\nsyn.file=alu.h\nsyn.file=reg_file.h\nsyn.file=inst_mem.h\nsyn.file=data_mem.h\nsyn.file=control.h\nsyn.file=riscv_defs.h\nsyn.file=riscv_single_cycle.h\ncosim.wave_debug=1\ncosim.trace_level=all\ncsim.code_analyzer=1"
+   }
+  ],
+  "cwd": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:01:24",
+ "timestampMillis": "1762705884493",
+ "status": {
+  "cmdId": "2d85648f-4ea0-4228-a143-aeb79b0ac048",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/09/25 22:01:28",
+ "timestampMillis": "1762705888597",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "riscv_single_cycle",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.cpp",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\imm_gen.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\alu.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\reg_file.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\inst_mem.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\data_mem.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\control.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_defs.h",
+     "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/09/25 22:01:28",
+ "timestampMillis": "1762705888599",
+ "buildStep": {
+  "cmdId": "46de3640-b25d-4211-81f3-941c139e1b99",
+  "name": "",
+  "logFile": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\Public\\Downloads\\MandI_Project\\MandI_Project"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:01:28",
+ "timestampMillis": "1762705888600",
+ "status": {
+  "cmdId": "46de3640-b25d-4211-81f3-941c139e1b99",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:28",
+ "timestampMillis": "1762705888600",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:28",
+ "timestampMillis": "1762705888600",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:28",
+ "timestampMillis": "1762705888601",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:56",
+ "timestampMillis": "1762705916645",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:56",
+ "timestampMillis": "1762705916645",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:56",
+ "timestampMillis": "1762705916646",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:01:56",
+ "timestampMillis": "1762705916646",
+ "status": {
+  "cmdId": "46de3640-b25d-4211-81f3-941c139e1b99",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/09/25 22:01:56",
+ "timestampMillis": "1762705916766",
+ "status": {
+  "cmdId": "2d85648f-4ea0-4228-a143-aeb79b0ac048",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:56",
+ "timestampMillis": "1762705916806",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\reports\\v++_compile_riscv_single_cycle_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/09/25 22:01:56",
+ "timestampMillis": "1762705916807",
+ "report": {
+  "path": "C:/Users\\Public\\Downloads\\MandI_Project\\MandI_Project\\riscv_single_cycle\\reports\\.db\\v++_compile_riscv_single_cycle_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

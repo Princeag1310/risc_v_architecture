@@ -1,0 +1,20 @@
+{
+    "0": {
+        "name": "riscv_single_cycle",
+        "file": "riscv_single_cycle.cpp",
+        "fileloc": "11",
+        "instructions": "276",
+        "total_instructions": "276",
+        "calls": "",
+        "basicblocks": "86",
+        "memory_accesses": "73",
+        "control_depth": "4",
+        "def_use_depth": "20",
+        "loads": {
+            "G": "32"
+        },
+        "stores": {
+            "G": "32"
+        }
+    }
+}

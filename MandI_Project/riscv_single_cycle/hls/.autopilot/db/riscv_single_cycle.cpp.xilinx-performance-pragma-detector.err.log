@@ -1,0 +1,224 @@
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:628:13: error: template argument for template type parameter must be a type
+    ret.V = _AP_ROOT_op_get_range(d_bv.V, l_index, h_index);
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:37: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                    ^~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:224:75: note: in instantiation of function template specialization 'ap_int_base<7, false>::ap_int_base<32, false>' requested here
+  AP_INLINE AP_NODEBUG ap_uint(const ap_range_ref<_AP_W2, _AP_S2>& ref) : Base(ref) {}
+                                                                          ^
+C:\Users\Public\Downloads\MandI_Project\MandI_Project/imm_gen.h:9:25: note: in instantiation of function template specialization 'ap_uint<7>::ap_uint<32, false>' requested here
+    ap_uint<7> opcode = inst.range(6,0);
+                        ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:628:13: error: expected a qualified name after 'typename'
+    ret.V = _AP_ROOT_op_get_range(d_bv.V, l_index, h_index);
+            ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:628:13: error: unknown type name 'type'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:628:13: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:628:13: error: use of undeclared identifier '__Val2__'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:628:13: error: use of undeclared identifier '__Val2__'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:580:62: note: expanded from macro '_ssdm_op_get_range'
+    __builtin_bit_part_select((void*)(&__Result__), (void*)(&__Val2__), Lo, \
+                                                             ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: template argument for template type parameter must be a type
+    tmpVal.V = _AP_ROOT_op_set_range(tmpVal.V, 0, W_ref2 - 1, v2.V);
+               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:586:37: note: expanded from macro '_ssdm_op_set_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0; \
+                                    ^~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:74:9: note: in instantiation of function template specialization 'ap_int_base<12, true>::ap_int_base<7, ap_int_base<7, false>, 5, ap_int_base<5, false> >' requested here
+      : Base(ref) {}
+        ^
+C:\Users\Public\Downloads\MandI_Project\MandI_Project/imm_gen.h:22:28: note: in instantiation of function template specialization 'ap_int<12>::ap_int<7, ap_int_base<7, false>, 5, ap_int_base<5, false> >' requested here
+        ap_int<12> imm = ( (ap_int<12>)( (imm11_5, imm4_0) ) );
+                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: expected a qualified name after 'typename'
+    tmpVal.V = _AP_ROOT_op_set_range(tmpVal.V, 0, W_ref2 - 1, v2.V);
+               ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:586:51: note: expanded from macro '_ssdm_op_set_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0; \
+                                                  ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: unknown type name 'type'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:586:51: note: expanded from macro '_ssdm_op_set_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0; \
+                                                  ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:587:17: note: expanded from macro '_ssdm_op_set_range'
+    typeof(Val) __Val2__ = Val;                                        \
+                ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: use of undeclared identifier '__Val2__'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:587:17: note: expanded from macro '_ssdm_op_set_range'
+    typeof(Val) __Val2__ = Val;                                        \
+                ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:588:18: note: expanded from macro '_ssdm_op_set_range'
+    typeof(Repl) __Repl2__ = Repl;                                     \
+                 ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: use of undeclared identifier '__Repl2__'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:588:18: note: expanded from macro '_ssdm_op_set_range'
+    typeof(Repl) __Repl2__ = Repl;                                     \
+                 ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: use of undeclared identifier '__Val2__'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:589:59: note: expanded from macro '_ssdm_op_set_range'
+    __builtin_bit_part_set((void*)(&__Result__), (void*)(&__Val2__),   \
+                                                          ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:264:16: error: use of undeclared identifier '__Repl2__'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:590:37: note: expanded from macro '_ssdm_op_set_range'
+                           (void*)(&__Repl2__), Lo, Hi);               \
+                                    ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:266:9: error: template argument for template type parameter must be a type
+        _AP_ROOT_op_set_range(tmpVal.V, W_ref2, W_ref1 + W_ref2 - 1, v1.V);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:586:37: note: expanded from macro '_ssdm_op_set_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0; \
+                                    ^~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:266:9: error: expected a qualified name after 'typename'
+        _AP_ROOT_op_set_range(tmpVal.V, W_ref2, W_ref1 + W_ref2 - 1, v1.V);
+        ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:586:51: note: expanded from macro '_ssdm_op_set_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0; \
+                                                  ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:266:9: error: unknown type name 'type'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:586:51: note: expanded from macro '_ssdm_op_set_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0; \
+                                                  ^
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project\riscv_single_cycle.cpp:3:
+In file included from C:\Users\Public\Downloads\MandI_Project\MandI_Project/riscv_defs.h:5:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_int.h:12:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_int_ref.h:266:9: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:660:3: note: expanded from macro '_AP_ROOT_op_set_range'
+  _ssdm_op_set_range(Val, Lo, Hi, Repl)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:587:17: note: expanded from macro '_ssdm_op_set_range'
+    typeof(Val) __Val2__ = Val;                                        \
+                ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]

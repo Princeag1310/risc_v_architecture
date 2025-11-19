@@ -1,0 +1,24 @@
+# ==============================================================
+# Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2025.1 (64-bit)
+# Tool Version Limit: 2025.05
+# Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+# Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+# 
+# ==============================================================
+%YAML 1.2
+---
+title: riscv_single_cycle driver
+type: driver
+properties:
+    compatible:
+        items:
+            - const: xlnx,riscv-single-cycle-1.0
+config:
+    - XRiscv_single_cycle_Config
+required:
+    - compatible
+    - reg: 2
+additionalProperties:
+   - interrupts
+   - interrupt-parent
+

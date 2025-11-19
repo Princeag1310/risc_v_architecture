@@ -1,0 +1,693 @@
+11/03/25 22:00:34: Running xcd server. This server was built by gradle.
+11/03/25 22:00:34: Server was asked to start on port: '51314'
+11/03/25 22:00:34: Server is using token UUID: 'b722de01-04cc-45b8-9e8d-c0d4e4cf6eec'
+11/03/25 22:00:34: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 22:00:34: Attempting to start server on port '51314'
+11/03/25 22:00:34: Running Dispatch Server
+11/03/25 22:00:34: Version 2.2.0
+11/03/25 22:00:36: Dispatch Server: Accepted socket connection from client
+11/03/25 22:00:36: Starting Socket connection
+11/03/25 22:00:36: EXCHANGE_TOKEN received, server token: b722de01-04cc-45b8-9e8d-c0d4e4cf6eec, passed token: b722de01-04cc-45b8-9e8d-c0d4e4cf6eec
+11/03/25 22:00:36: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 22:00:36: SESSION_MGR: creating session with session uuid: '257cd1c3-e314-4960-a752-3501aa9e991b' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:00:36: KERNEL_SVC: creating session with uuid: '257cd1c3-e314-4960-a752-3501aa9e991b' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:00:36: GUIDANCE_SMGR: creating guidance session with uuid: '257cd1c3-e314-4960-a752-3501aa9e991b' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:00:36: SYSTEM_DIAGRAM: creating session with uuid: '257cd1c3-e314-4960-a752-3501aa9e991b' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:00:47: Dispatch Server: Accepted socket connection from client
+11/03/25 22:00:47: Starting Socket connection
+11/03/25 22:01:00: SESSION_MGR: closing session for UUID '257cd1c3-e314-4960-a752-3501aa9e991b' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:01:00: KERNEL_SVC: closing session for UUID '257cd1c3-e314-4960-a752-3501aa9e991b' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:01:00: GUIDANCE_SMGR: closing session for UUID '257cd1c3-e314-4960-a752-3501aa9e991b' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:01:00: SYSTEM_DIAGRAM: closing session for UUID '257cd1c3-e314-4960-a752-3501aa9e991b' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:01:00: STOP_SERVER received, server token: b722de01-04cc-45b8-9e8d-c0d4e4cf6eec, passed token: b722de01-04cc-45b8-9e8d-c0d4e4cf6eec
+11/03/25 22:01:00: Socket received request to stop server.
+11/03/25 22:01:00: Dispatch Server: do_await_stop
+11/03/25 22:01:00: SERVER: destructor for server bound to port 51314
+11/03/25 22:06:19: Running xcd server. This server was built by gradle.
+11/03/25 22:06:19: Server was asked to start on port: '65404'
+11/03/25 22:06:19: Server is using token UUID: '1af9e882-dd39-480a-b40b-df467004beba'
+11/03/25 22:06:19: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 22:06:19: Attempting to start server on port '65404'
+11/03/25 22:06:19: Running Dispatch Server
+11/03/25 22:06:19: Version 2.2.0
+11/03/25 22:06:21: Dispatch Server: Accepted socket connection from client
+11/03/25 22:06:21: Starting Socket connection
+11/03/25 22:06:21: EXCHANGE_TOKEN received, server token: 1af9e882-dd39-480a-b40b-df467004beba, passed token: 1af9e882-dd39-480a-b40b-df467004beba
+11/03/25 22:06:21: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 22:06:21: SESSION_MGR: creating session with session uuid: '8925432c-4743-4c3f-a498-25c018f35fbb' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:21: KERNEL_SVC: creating session with uuid: '8925432c-4743-4c3f-a498-25c018f35fbb' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:21: GUIDANCE_SMGR: creating guidance session with uuid: '8925432c-4743-4c3f-a498-25c018f35fbb' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:21: SYSTEM_DIAGRAM: creating session with uuid: '8925432c-4743-4c3f-a498-25c018f35fbb' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:25: Dispatch Server: Accepted socket connection from client
+11/03/25 22:06:25: Starting Socket connection
+11/03/25 22:06:31: SESSION_MGR: closing session for UUID '8925432c-4743-4c3f-a498-25c018f35fbb' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:31: KERNEL_SVC: closing session for UUID '8925432c-4743-4c3f-a498-25c018f35fbb' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:31: GUIDANCE_SMGR: closing session for UUID '8925432c-4743-4c3f-a498-25c018f35fbb' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:31: SYSTEM_DIAGRAM: closing session for UUID '8925432c-4743-4c3f-a498-25c018f35fbb' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:06:31: STOP_SERVER received, server token: 1af9e882-dd39-480a-b40b-df467004beba, passed token: 1af9e882-dd39-480a-b40b-df467004beba
+11/03/25 22:06:31: Socket received request to stop server.
+11/03/25 22:06:31: Dispatch Server: do_await_stop
+11/03/25 22:06:31: SERVER: destructor for server bound to port 65404
+11/03/25 22:08:48: Running xcd server. This server was built by gradle.
+11/03/25 22:08:48: Server was asked to start on port: '60654'
+11/03/25 22:08:48: Server is using token UUID: '45f72178-5a86-4c53-b0d8-aa228674c625'
+11/03/25 22:08:48: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 22:08:48: Attempting to start server on port '60654'
+11/03/25 22:08:48: Running Dispatch Server
+11/03/25 22:08:48: Version 2.2.0
+11/03/25 22:08:50: Dispatch Server: Accepted socket connection from client
+11/03/25 22:08:50: Starting Socket connection
+11/03/25 22:08:50: EXCHANGE_TOKEN received, server token: 45f72178-5a86-4c53-b0d8-aa228674c625, passed token: 45f72178-5a86-4c53-b0d8-aa228674c625
+11/03/25 22:08:51: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 22:08:51: SESSION_MGR: creating session with session uuid: 'c2d60366-d612-40de-bd2a-f7481781d5db' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:08:51: KERNEL_SVC: creating session with uuid: 'c2d60366-d612-40de-bd2a-f7481781d5db' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:08:51: GUIDANCE_SMGR: creating guidance session with uuid: 'c2d60366-d612-40de-bd2a-f7481781d5db' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:08:51: SYSTEM_DIAGRAM: creating session with uuid: 'c2d60366-d612-40de-bd2a-f7481781d5db' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:08:56: Dispatch Server: Accepted socket connection from client
+11/03/25 22:08:56: Starting Socket connection
+11/03/25 22:09:27: SESSION_MGR: closing session for UUID 'c2d60366-d612-40de-bd2a-f7481781d5db' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:09:27: KERNEL_SVC: closing session for UUID 'c2d60366-d612-40de-bd2a-f7481781d5db' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:09:27: GUIDANCE_SMGR: closing session for UUID 'c2d60366-d612-40de-bd2a-f7481781d5db' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:09:27: SYSTEM_DIAGRAM: closing session for UUID 'c2d60366-d612-40de-bd2a-f7481781d5db' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:09:27: STOP_SERVER received, server token: 45f72178-5a86-4c53-b0d8-aa228674c625, passed token: 45f72178-5a86-4c53-b0d8-aa228674c625
+11/03/25 22:09:27: Socket received request to stop server.
+11/03/25 22:09:27: Dispatch Server: do_await_stop
+11/03/25 22:09:27: SERVER: destructor for server bound to port 60654
+11/03/25 22:22:42: Running xcd server. This server was built by gradle.
+11/03/25 22:22:42: Server was asked to start on port: '52017'
+11/03/25 22:22:42: Server is using token UUID: 'f4c3b10d-2b0b-416a-9a14-075d10b0f5c7'
+11/03/25 22:22:42: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 22:22:42: Attempting to start server on port '52017'
+11/03/25 22:22:42: Running Dispatch Server
+11/03/25 22:22:42: Version 2.2.0
+11/03/25 22:22:45: Dispatch Server: Accepted socket connection from client
+11/03/25 22:22:45: Starting Socket connection
+11/03/25 22:22:45: EXCHANGE_TOKEN received, server token: f4c3b10d-2b0b-416a-9a14-075d10b0f5c7, passed token: f4c3b10d-2b0b-416a-9a14-075d10b0f5c7
+11/03/25 22:22:45: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 22:22:45: SESSION_MGR: creating session with session uuid: '8987c31b-9fd1-4c5c-8663-683f9b001e9d' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:22:45: KERNEL_SVC: creating session with uuid: '8987c31b-9fd1-4c5c-8663-683f9b001e9d' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:22:45: GUIDANCE_SMGR: creating guidance session with uuid: '8987c31b-9fd1-4c5c-8663-683f9b001e9d' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:22:45: SYSTEM_DIAGRAM: creating session with uuid: '8987c31b-9fd1-4c5c-8663-683f9b001e9d' and name 'v++_compile_riscv_single_cycle'
+11/03/25 22:22:50: Dispatch Server: Accepted socket connection from client
+11/03/25 22:22:50: Starting Socket connection
+11/03/25 22:23:14: SESSION_MGR: closing session for UUID '8987c31b-9fd1-4c5c-8663-683f9b001e9d' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:23:14: KERNEL_SVC: closing session for UUID '8987c31b-9fd1-4c5c-8663-683f9b001e9d' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:23:14: GUIDANCE_SMGR: closing session for UUID '8987c31b-9fd1-4c5c-8663-683f9b001e9d' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:23:14: SYSTEM_DIAGRAM: closing session for UUID '8987c31b-9fd1-4c5c-8663-683f9b001e9d' with name 'v++_compile_riscv_single_cycle'
+11/03/25 22:23:14: STOP_SERVER received, server token: f4c3b10d-2b0b-416a-9a14-075d10b0f5c7, passed token: f4c3b10d-2b0b-416a-9a14-075d10b0f5c7
+11/03/25 22:23:14: Socket received request to stop server.
+11/03/25 22:23:14: Dispatch Server: do_await_stop
+11/03/25 22:23:14: SERVER: destructor for server bound to port 52017
+11/03/25 22:25:40: Running xcd server. This server was built by gradle.
+11/03/25 22:25:40: Server was asked to start on port: '49673'
+11/03/25 22:25:40: Server is using token UUID: 'e6c52b15-224c-4fbd-8a52-c00b6057c930'
+11/03/25 22:25:40: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 22:25:40: Attempting to start server on port '49673'
+11/03/25 22:25:40: Running Dispatch Server
+11/03/25 22:25:40: Version 2.2.0
+11/03/25 22:25:42: Dispatch Server: Accepted socket connection from client
+11/03/25 22:25:42: Starting Socket connection
+11/03/25 22:25:42: EXCHANGE_TOKEN received, server token: e6c52b15-224c-4fbd-8a52-c00b6057c930, passed token: e6c52b15-224c-4fbd-8a52-c00b6057c930
+11/03/25 22:25:42: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 22:25:42: SESSION_MGR: creating session with session uuid: '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:25:42: KERNEL_SVC: creating session with uuid: '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:25:42: GUIDANCE_SMGR: creating guidance session with uuid: '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:25:42: SYSTEM_DIAGRAM: creating session with uuid: '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:25:46: Dispatch Server: Accepted socket connection from client
+11/03/25 22:25:46: Starting Socket connection
+11/03/25 22:27:54: SESSION_MGR: closing session for UUID '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:27:54: KERNEL_SVC: closing session for UUID '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:27:54: GUIDANCE_SMGR: closing session for UUID '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:27:54: SYSTEM_DIAGRAM: closing session for UUID '71c4e130-eacb-4c44-bc98-5e07bb3b2eb4' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 22:27:54: STOP_SERVER received, server token: e6c52b15-224c-4fbd-8a52-c00b6057c930, passed token: e6c52b15-224c-4fbd-8a52-c00b6057c930
+11/03/25 22:27:54: Socket received request to stop server.
+11/03/25 22:27:54: Dispatch Server: do_await_stop
+11/03/25 22:27:54: SERVER: destructor for server bound to port 49673
+11/03/25 23:02:52: Running xcd server. This server was built by gradle.
+11/03/25 23:02:52: Server was asked to start on port: '51781'
+11/03/25 23:02:52: Server is using token UUID: '308c3c4d-f547-431e-8d95-f0d0e73c7b9b'
+11/03/25 23:02:52: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:02:52: Attempting to start server on port '51781'
+11/03/25 23:02:52: Running Dispatch Server
+11/03/25 23:02:52: Version 2.2.0
+11/03/25 23:02:54: Dispatch Server: Accepted socket connection from client
+11/03/25 23:02:54: Starting Socket connection
+11/03/25 23:02:54: EXCHANGE_TOKEN received, server token: 308c3c4d-f547-431e-8d95-f0d0e73c7b9b, passed token: 308c3c4d-f547-431e-8d95-f0d0e73c7b9b
+11/03/25 23:02:55: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:02:55: SESSION_MGR: creating session with session uuid: '9610f697-ceb3-4cbf-83dd-6578944b5c01' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:02:55: KERNEL_SVC: creating session with uuid: '9610f697-ceb3-4cbf-83dd-6578944b5c01' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:02:55: GUIDANCE_SMGR: creating guidance session with uuid: '9610f697-ceb3-4cbf-83dd-6578944b5c01' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:02:55: SYSTEM_DIAGRAM: creating session with uuid: '9610f697-ceb3-4cbf-83dd-6578944b5c01' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:03:04: Dispatch Server: Accepted socket connection from client
+11/03/25 23:03:04: Starting Socket connection
+11/03/25 23:04:17: Dispatch Server: Accepted socket connection from client
+11/03/25 23:04:17: Starting Socket connection
+11/03/25 23:06:31: Dispatch Server: Accepted socket connection from client
+11/03/25 23:06:31: Starting Socket connection
+11/03/25 23:08:22: Dispatch Server: Accepted socket connection from client
+11/03/25 23:08:22: Starting Socket connection
+11/03/25 23:14:16: SESSION_MGR: closing session for UUID '9610f697-ceb3-4cbf-83dd-6578944b5c01' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:14:16: KERNEL_SVC: closing session for UUID '9610f697-ceb3-4cbf-83dd-6578944b5c01' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:14:16: GUIDANCE_SMGR: closing session for UUID '9610f697-ceb3-4cbf-83dd-6578944b5c01' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:14:16: SYSTEM_DIAGRAM: closing session for UUID '9610f697-ceb3-4cbf-83dd-6578944b5c01' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:14:16: STOP_SERVER received, server token: 308c3c4d-f547-431e-8d95-f0d0e73c7b9b, passed token: 308c3c4d-f547-431e-8d95-f0d0e73c7b9b
+11/03/25 23:14:16: Socket received request to stop server.
+11/03/25 23:14:16: Dispatch Server: do_await_stop
+11/03/25 23:14:16: SERVER: destructor for server bound to port 51781
+11/03/25 23:15:37: Running xcd server. This server was built by gradle.
+11/03/25 23:15:37: Server was asked to start on port: '51515'
+11/03/25 23:15:37: Server is using token UUID: 'cd986b41-1039-4382-87d9-e83d922ee836'
+11/03/25 23:15:37: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:15:37: Attempting to start server on port '51515'
+11/03/25 23:15:37: Running Dispatch Server
+11/03/25 23:15:37: Version 2.2.0
+11/03/25 23:15:40: Dispatch Server: Accepted socket connection from client
+11/03/25 23:15:40: Starting Socket connection
+11/03/25 23:15:40: EXCHANGE_TOKEN received, server token: cd986b41-1039-4382-87d9-e83d922ee836, passed token: cd986b41-1039-4382-87d9-e83d922ee836
+11/03/25 23:15:40: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:15:40: SESSION_MGR: creating session with session uuid: '89f1ac50-1344-4116-9163-4d0d3cf7b99f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:15:40: KERNEL_SVC: creating session with uuid: '89f1ac50-1344-4116-9163-4d0d3cf7b99f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:15:40: GUIDANCE_SMGR: creating guidance session with uuid: '89f1ac50-1344-4116-9163-4d0d3cf7b99f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:15:40: SYSTEM_DIAGRAM: creating session with uuid: '89f1ac50-1344-4116-9163-4d0d3cf7b99f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:15:46: Dispatch Server: Accepted socket connection from client
+11/03/25 23:15:46: Starting Socket connection
+11/03/25 23:16:10: SESSION_MGR: closing session for UUID '89f1ac50-1344-4116-9163-4d0d3cf7b99f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:16:10: KERNEL_SVC: closing session for UUID '89f1ac50-1344-4116-9163-4d0d3cf7b99f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:16:10: GUIDANCE_SMGR: closing session for UUID '89f1ac50-1344-4116-9163-4d0d3cf7b99f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:16:10: SYSTEM_DIAGRAM: closing session for UUID '89f1ac50-1344-4116-9163-4d0d3cf7b99f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:16:10: STOP_SERVER received, server token: cd986b41-1039-4382-87d9-e83d922ee836, passed token: cd986b41-1039-4382-87d9-e83d922ee836
+11/03/25 23:16:10: Socket received request to stop server.
+11/03/25 23:16:10: Dispatch Server: do_await_stop
+11/03/25 23:16:10: SERVER: destructor for server bound to port 51515
+11/03/25 23:16:33: Running xcd server. This server was built by gradle.
+11/03/25 23:16:33: Server was asked to start on port: '51542'
+11/03/25 23:16:33: Server is using token UUID: '6c54bce3-e357-404a-a50a-1e2b81797939'
+11/03/25 23:16:33: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:16:33: Attempting to start server on port '51542'
+11/03/25 23:16:33: Running Dispatch Server
+11/03/25 23:16:33: Version 2.2.0
+11/03/25 23:16:36: Dispatch Server: Accepted socket connection from client
+11/03/25 23:16:36: Starting Socket connection
+11/03/25 23:16:36: EXCHANGE_TOKEN received, server token: 6c54bce3-e357-404a-a50a-1e2b81797939, passed token: 6c54bce3-e357-404a-a50a-1e2b81797939
+11/03/25 23:16:36: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:16:36: SESSION_MGR: creating session with session uuid: 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:16:36: KERNEL_SVC: creating session with uuid: 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:16:36: GUIDANCE_SMGR: creating guidance session with uuid: 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:16:36: SYSTEM_DIAGRAM: creating session with uuid: 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:16:41: Dispatch Server: Accepted socket connection from client
+11/03/25 23:16:41: Starting Socket connection
+11/03/25 23:17:13: SESSION_MGR: closing session for UUID 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:17:13: KERNEL_SVC: closing session for UUID 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:17:13: GUIDANCE_SMGR: closing session for UUID 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:17:13: SYSTEM_DIAGRAM: closing session for UUID 'aa9fc622-2694-42e3-bf38-87a1ee5860d4' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:17:13: STOP_SERVER received, server token: 6c54bce3-e357-404a-a50a-1e2b81797939, passed token: 6c54bce3-e357-404a-a50a-1e2b81797939
+11/03/25 23:17:13: Socket received request to stop server.
+11/03/25 23:17:13: Dispatch Server: do_await_stop
+11/03/25 23:17:13: SERVER: destructor for server bound to port 51542
+11/03/25 23:17:51: Running xcd server. This server was built by gradle.
+11/03/25 23:17:51: Server was asked to start on port: '51563'
+11/03/25 23:17:51: Server is using token UUID: 'ad76d16d-9e4f-407f-9f3e-75adcc91a52c'
+11/03/25 23:17:51: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:17:51: Attempting to start server on port '51563'
+11/03/25 23:17:51: Running Dispatch Server
+11/03/25 23:17:51: Version 2.2.0
+11/03/25 23:17:53: Dispatch Server: Accepted socket connection from client
+11/03/25 23:17:53: Starting Socket connection
+11/03/25 23:17:53: EXCHANGE_TOKEN received, server token: ad76d16d-9e4f-407f-9f3e-75adcc91a52c, passed token: ad76d16d-9e4f-407f-9f3e-75adcc91a52c
+11/03/25 23:17:54: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:17:54: SESSION_MGR: creating session with session uuid: 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:17:54: KERNEL_SVC: creating session with uuid: 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:17:54: GUIDANCE_SMGR: creating guidance session with uuid: 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:17:54: SYSTEM_DIAGRAM: creating session with uuid: 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:17:59: Dispatch Server: Accepted socket connection from client
+11/03/25 23:17:59: Starting Socket connection
+11/03/25 23:18:15: SESSION_MGR: closing session for UUID 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:18:15: KERNEL_SVC: closing session for UUID 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:18:15: GUIDANCE_SMGR: closing session for UUID 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:18:15: SYSTEM_DIAGRAM: closing session for UUID 'c7e7a2b0-9e40-48b6-8259-f309788e4ff9' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:18:15: STOP_SERVER received, server token: ad76d16d-9e4f-407f-9f3e-75adcc91a52c, passed token: ad76d16d-9e4f-407f-9f3e-75adcc91a52c
+11/03/25 23:18:15: Socket received request to stop server.
+11/03/25 23:18:15: Dispatch Server: do_await_stop
+11/03/25 23:18:15: SERVER: destructor for server bound to port 51563
+11/03/25 23:18:30: Running xcd server. This server was built by gradle.
+11/03/25 23:18:30: Server was asked to start on port: '51382'
+11/03/25 23:18:30: Server is using token UUID: 'fd5107bd-2303-4444-8aaa-7039ed1d2a1f'
+11/03/25 23:18:30: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:18:30: Attempting to start server on port '51382'
+11/03/25 23:18:30: Running Dispatch Server
+11/03/25 23:18:30: Version 2.2.0
+11/03/25 23:18:32: Dispatch Server: Accepted socket connection from client
+11/03/25 23:18:32: Starting Socket connection
+11/03/25 23:18:32: EXCHANGE_TOKEN received, server token: fd5107bd-2303-4444-8aaa-7039ed1d2a1f, passed token: fd5107bd-2303-4444-8aaa-7039ed1d2a1f
+11/03/25 23:18:32: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:18:32: SESSION_MGR: creating session with session uuid: '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:18:32: KERNEL_SVC: creating session with uuid: '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:18:32: GUIDANCE_SMGR: creating guidance session with uuid: '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:18:32: SYSTEM_DIAGRAM: creating session with uuid: '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:18:38: Dispatch Server: Accepted socket connection from client
+11/03/25 23:18:38: Starting Socket connection
+11/03/25 23:19:04: SESSION_MGR: closing session for UUID '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:19:04: KERNEL_SVC: closing session for UUID '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:19:04: GUIDANCE_SMGR: closing session for UUID '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:19:04: SYSTEM_DIAGRAM: closing session for UUID '2862bfa6-f784-49dc-b16d-9dd3cb81ec7f' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:19:04: STOP_SERVER received, server token: fd5107bd-2303-4444-8aaa-7039ed1d2a1f, passed token: fd5107bd-2303-4444-8aaa-7039ed1d2a1f
+11/03/25 23:19:04: Socket received request to stop server.
+11/03/25 23:19:04: Dispatch Server: do_await_stop
+11/03/25 23:19:04: SERVER: destructor for server bound to port 51382
+11/03/25 23:19:24: Running xcd server. This server was built by gradle.
+11/03/25 23:19:24: Server was asked to start on port: '51392'
+11/03/25 23:19:24: Server is using token UUID: '6836c01e-6dd4-4cfb-9884-8c6d8eebb42f'
+11/03/25 23:19:24: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:19:24: Attempting to start server on port '51392'
+11/03/25 23:19:24: Running Dispatch Server
+11/03/25 23:19:24: Version 2.2.0
+11/03/25 23:19:27: Dispatch Server: Accepted socket connection from client
+11/03/25 23:19:27: Starting Socket connection
+11/03/25 23:19:27: EXCHANGE_TOKEN received, server token: 6836c01e-6dd4-4cfb-9884-8c6d8eebb42f, passed token: 6836c01e-6dd4-4cfb-9884-8c6d8eebb42f
+11/03/25 23:19:27: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:19:27: SESSION_MGR: creating session with session uuid: '1bed019e-2116-40e3-82b9-2840b31ca07a' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:19:27: KERNEL_SVC: creating session with uuid: '1bed019e-2116-40e3-82b9-2840b31ca07a' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:19:27: GUIDANCE_SMGR: creating guidance session with uuid: '1bed019e-2116-40e3-82b9-2840b31ca07a' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:19:27: SYSTEM_DIAGRAM: creating session with uuid: '1bed019e-2116-40e3-82b9-2840b31ca07a' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:19:32: Dispatch Server: Accepted socket connection from client
+11/03/25 23:19:32: Starting Socket connection
+11/03/25 23:33:44: Running xcd server. This server was built by gradle.
+11/03/25 23:33:44: Server was asked to start on port: '60327'
+11/03/25 23:33:44: Server is using token UUID: '964fa0be-2447-4b85-9ea7-563fbb6d14a6'
+11/03/25 23:33:44: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:33:44: Attempting to start server on port '60327'
+11/03/25 23:33:44: Running Dispatch Server
+11/03/25 23:33:44: Version 2.2.0
+11/03/25 23:33:47: Dispatch Server: Accepted socket connection from client
+11/03/25 23:33:47: Starting Socket connection
+11/03/25 23:33:47: EXCHANGE_TOKEN received, server token: 964fa0be-2447-4b85-9ea7-563fbb6d14a6, passed token: 964fa0be-2447-4b85-9ea7-563fbb6d14a6
+11/03/25 23:33:47: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:33:47: SESSION_MGR: creating session with session uuid: '57c34eb0-739b-424b-ba80-8254b9b52c4f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:47: KERNEL_SVC: creating session with uuid: '57c34eb0-739b-424b-ba80-8254b9b52c4f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:47: GUIDANCE_SMGR: creating guidance session with uuid: '57c34eb0-739b-424b-ba80-8254b9b52c4f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:47: SYSTEM_DIAGRAM: creating session with uuid: '57c34eb0-739b-424b-ba80-8254b9b52c4f' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:53: Dispatch Server: Accepted socket connection from client
+11/03/25 23:33:53: Starting Socket connection
+11/03/25 23:33:53: SESSION_MGR: closing session for UUID '57c34eb0-739b-424b-ba80-8254b9b52c4f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:53: KERNEL_SVC: closing session for UUID '57c34eb0-739b-424b-ba80-8254b9b52c4f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:53: GUIDANCE_SMGR: closing session for UUID '57c34eb0-739b-424b-ba80-8254b9b52c4f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:53: SYSTEM_DIAGRAM: closing session for UUID '57c34eb0-739b-424b-ba80-8254b9b52c4f' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:33:53: STOP_SERVER received, server token: 964fa0be-2447-4b85-9ea7-563fbb6d14a6, passed token: 964fa0be-2447-4b85-9ea7-563fbb6d14a6
+11/03/25 23:33:53: Socket received request to stop server.
+11/03/25 23:33:53: Dispatch Server: do_await_stop
+11/03/25 23:33:53: SERVER: destructor for server bound to port 60327
+11/03/25 23:35:31: SESSION_MGR: closing session for UUID '1bed019e-2116-40e3-82b9-2840b31ca07a' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:35:31: KERNEL_SVC: closing session for UUID '1bed019e-2116-40e3-82b9-2840b31ca07a' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:35:31: GUIDANCE_SMGR: closing session for UUID '1bed019e-2116-40e3-82b9-2840b31ca07a' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:35:31: SYSTEM_DIAGRAM: closing session for UUID '1bed019e-2116-40e3-82b9-2840b31ca07a' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:35:31: STOP_SERVER received, server token: 6836c01e-6dd4-4cfb-9884-8c6d8eebb42f, passed token: 6836c01e-6dd4-4cfb-9884-8c6d8eebb42f
+11/03/25 23:35:31: Socket received request to stop server.
+11/03/25 23:35:31: Dispatch Server: do_await_stop
+11/03/25 23:35:31: SERVER: destructor for server bound to port 51392
+11/03/25 23:36:10: Running xcd server. This server was built by gradle.
+11/03/25 23:36:10: Server was asked to start on port: '59013'
+11/03/25 23:36:10: Server is using token UUID: '07827039-32a2-4f89-899b-a0e526f2c10a'
+11/03/25 23:36:10: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:36:10: Attempting to start server on port '59013'
+11/03/25 23:36:10: Running Dispatch Server
+11/03/25 23:36:10: Version 2.2.0
+11/03/25 23:36:12: Dispatch Server: Accepted socket connection from client
+11/03/25 23:36:12: Starting Socket connection
+11/03/25 23:36:12: EXCHANGE_TOKEN received, server token: 07827039-32a2-4f89-899b-a0e526f2c10a, passed token: 07827039-32a2-4f89-899b-a0e526f2c10a
+11/03/25 23:36:13: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:36:13: SESSION_MGR: creating session with session uuid: 'f707d2fb-6d76-4441-82bf-a53c022907ca' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:13: KERNEL_SVC: creating session with uuid: 'f707d2fb-6d76-4441-82bf-a53c022907ca' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:13: GUIDANCE_SMGR: creating guidance session with uuid: 'f707d2fb-6d76-4441-82bf-a53c022907ca' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:13: SYSTEM_DIAGRAM: creating session with uuid: 'f707d2fb-6d76-4441-82bf-a53c022907ca' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:16: Dispatch Server: Accepted socket connection from client
+11/03/25 23:36:16: Starting Socket connection
+11/03/25 23:36:28: SESSION_MGR: closing session for UUID 'f707d2fb-6d76-4441-82bf-a53c022907ca' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:28: KERNEL_SVC: closing session for UUID 'f707d2fb-6d76-4441-82bf-a53c022907ca' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:28: GUIDANCE_SMGR: closing session for UUID 'f707d2fb-6d76-4441-82bf-a53c022907ca' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:28: SYSTEM_DIAGRAM: closing session for UUID 'f707d2fb-6d76-4441-82bf-a53c022907ca' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:36:28: STOP_SERVER received, server token: 07827039-32a2-4f89-899b-a0e526f2c10a, passed token: 07827039-32a2-4f89-899b-a0e526f2c10a
+11/03/25 23:36:28: Socket received request to stop server.
+11/03/25 23:36:28: Dispatch Server: do_await_stop
+11/03/25 23:36:28: SERVER: destructor for server bound to port 59013
+11/03/25 23:37:17: Running xcd server. This server was built by gradle.
+11/03/25 23:37:17: Server was asked to start on port: '59024'
+11/03/25 23:37:17: Server is using token UUID: 'a259a1b6-aa35-4da7-8327-0cb0b8713b9c'
+11/03/25 23:37:17: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:37:17: Attempting to start server on port '59024'
+11/03/25 23:37:17: Running Dispatch Server
+11/03/25 23:37:17: Version 2.2.0
+11/03/25 23:37:20: Dispatch Server: Accepted socket connection from client
+11/03/25 23:37:20: Starting Socket connection
+11/03/25 23:37:20: EXCHANGE_TOKEN received, server token: a259a1b6-aa35-4da7-8327-0cb0b8713b9c, passed token: a259a1b6-aa35-4da7-8327-0cb0b8713b9c
+11/03/25 23:37:20: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:37:20: SESSION_MGR: creating session with session uuid: 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:20: KERNEL_SVC: creating session with uuid: 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:20: GUIDANCE_SMGR: creating guidance session with uuid: 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:20: SYSTEM_DIAGRAM: creating session with uuid: 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' and name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:23: Dispatch Server: Accepted socket connection from client
+11/03/25 23:37:23: Starting Socket connection
+11/03/25 23:37:48: SESSION_MGR: closing session for UUID 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:48: KERNEL_SVC: closing session for UUID 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:48: GUIDANCE_SMGR: closing session for UUID 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:48: SYSTEM_DIAGRAM: closing session for UUID 'f177d4c0-f159-4ca9-ac09-1c98147d1acf' with name 'v++_compile_riscv_single_cycle'
+11/03/25 23:37:48: STOP_SERVER received, server token: a259a1b6-aa35-4da7-8327-0cb0b8713b9c, passed token: a259a1b6-aa35-4da7-8327-0cb0b8713b9c
+11/03/25 23:37:48: Socket received request to stop server.
+11/03/25 23:37:48: Dispatch Server: do_await_stop
+11/03/25 23:37:48: SERVER: destructor for server bound to port 59024
+11/03/25 23:37:59: Running xcd server. This server was built by gradle.
+11/03/25 23:37:59: Server was asked to start on port: '59038'
+11/03/25 23:37:59: Server is using token UUID: 'fcb1c83d-4fa3-439b-8a74-10c7dc791c79'
+11/03/25 23:37:59: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/03/25 23:37:59: Attempting to start server on port '59038'
+11/03/25 23:37:59: Running Dispatch Server
+11/03/25 23:37:59: Version 2.2.0
+11/03/25 23:38:01: Dispatch Server: Accepted socket connection from client
+11/03/25 23:38:01: Starting Socket connection
+11/03/25 23:38:01: EXCHANGE_TOKEN received, server token: fcb1c83d-4fa3-439b-8a74-10c7dc791c79, passed token: fcb1c83d-4fa3-439b-8a74-10c7dc791c79
+11/03/25 23:38:01: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/03/25 23:38:01: SESSION_MGR: creating session with session uuid: 'f92225bf-f37d-467d-a575-1004831d9924' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:38:01: KERNEL_SVC: creating session with uuid: 'f92225bf-f37d-467d-a575-1004831d9924' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:38:01: GUIDANCE_SMGR: creating guidance session with uuid: 'f92225bf-f37d-467d-a575-1004831d9924' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:38:01: SYSTEM_DIAGRAM: creating session with uuid: 'f92225bf-f37d-467d-a575-1004831d9924' and name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:38:04: Dispatch Server: Accepted socket connection from client
+11/03/25 23:38:04: Starting Socket connection
+11/03/25 23:57:11: SESSION_MGR: closing session for UUID 'f92225bf-f37d-467d-a575-1004831d9924' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:57:11: KERNEL_SVC: closing session for UUID 'f92225bf-f37d-467d-a575-1004831d9924' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:57:11: GUIDANCE_SMGR: closing session for UUID 'f92225bf-f37d-467d-a575-1004831d9924' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:57:11: SYSTEM_DIAGRAM: closing session for UUID 'f92225bf-f37d-467d-a575-1004831d9924' with name 'vitis-run_compile_riscv_single_cycle'
+11/03/25 23:57:11: STOP_SERVER received, server token: fcb1c83d-4fa3-439b-8a74-10c7dc791c79, passed token: fcb1c83d-4fa3-439b-8a74-10c7dc791c79
+11/03/25 23:57:11: Socket received request to stop server.
+11/03/25 23:57:11: Dispatch Server: do_await_stop
+11/03/25 23:57:11: SERVER: destructor for server bound to port 59038
+11/04/25 16:04:47: Running xcd server. This server was built by gradle.
+11/04/25 16:04:47: Server was asked to start on port: '62008'
+11/04/25 16:04:47: Server is using token UUID: 'a5ce73c5-cf63-470f-8224-6573438de738'
+11/04/25 16:04:47: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/04/25 16:04:47: Attempting to start server on port '62008'
+11/04/25 16:04:47: Running Dispatch Server
+11/04/25 16:04:47: Version 2.2.0
+11/04/25 16:04:49: Dispatch Server: Accepted socket connection from client
+11/04/25 16:04:49: Starting Socket connection
+11/04/25 16:04:49: EXCHANGE_TOKEN received, server token: a5ce73c5-cf63-470f-8224-6573438de738, passed token: a5ce73c5-cf63-470f-8224-6573438de738
+11/04/25 16:04:50: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/04/25 16:04:50: SESSION_MGR: creating session with session uuid: 'f072c239-61ec-4593-9eec-a3286bd89210' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:04:50: KERNEL_SVC: creating session with uuid: 'f072c239-61ec-4593-9eec-a3286bd89210' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:04:50: GUIDANCE_SMGR: creating guidance session with uuid: 'f072c239-61ec-4593-9eec-a3286bd89210' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:04:50: SYSTEM_DIAGRAM: creating session with uuid: 'f072c239-61ec-4593-9eec-a3286bd89210' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:04:59: Dispatch Server: Accepted socket connection from client
+11/04/25 16:04:59: Starting Socket connection
+11/04/25 16:05:32: SESSION_MGR: closing session for UUID 'f072c239-61ec-4593-9eec-a3286bd89210' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:05:32: KERNEL_SVC: closing session for UUID 'f072c239-61ec-4593-9eec-a3286bd89210' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:05:32: GUIDANCE_SMGR: closing session for UUID 'f072c239-61ec-4593-9eec-a3286bd89210' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:05:32: SYSTEM_DIAGRAM: closing session for UUID 'f072c239-61ec-4593-9eec-a3286bd89210' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:05:32: STOP_SERVER received, server token: a5ce73c5-cf63-470f-8224-6573438de738, passed token: a5ce73c5-cf63-470f-8224-6573438de738
+11/04/25 16:05:32: Socket received request to stop server.
+11/04/25 16:05:32: Dispatch Server: do_await_stop
+11/04/25 16:05:32: SERVER: destructor for server bound to port 62008
+11/04/25 16:06:01: Running xcd server. This server was built by gradle.
+11/04/25 16:06:01: Server was asked to start on port: '65402'
+11/04/25 16:06:01: Server is using token UUID: 'edf4ff0a-cd29-4854-950a-ef6ebaeca0fe'
+11/04/25 16:06:01: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/04/25 16:06:01: Attempting to start server on port '65402'
+11/04/25 16:06:01: Running Dispatch Server
+11/04/25 16:06:01: Version 2.2.0
+11/04/25 16:06:03: Dispatch Server: Accepted socket connection from client
+11/04/25 16:06:03: Starting Socket connection
+11/04/25 16:06:03: EXCHANGE_TOKEN received, server token: edf4ff0a-cd29-4854-950a-ef6ebaeca0fe, passed token: edf4ff0a-cd29-4854-950a-ef6ebaeca0fe
+11/04/25 16:06:03: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/04/25 16:06:03: SESSION_MGR: creating session with session uuid: '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:06:03: KERNEL_SVC: creating session with uuid: '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:06:03: GUIDANCE_SMGR: creating guidance session with uuid: '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:06:03: SYSTEM_DIAGRAM: creating session with uuid: '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' and name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:06:13: Dispatch Server: Accepted socket connection from client
+11/04/25 16:06:13: Starting Socket connection
+11/04/25 16:07:35: Dispatch Server: Accepted socket connection from client
+11/04/25 16:07:35: Starting Socket connection
+11/04/25 16:10:00: Dispatch Server: Accepted socket connection from client
+11/04/25 16:10:00: Starting Socket connection
+11/04/25 16:11:35: Dispatch Server: Accepted socket connection from client
+11/04/25 16:11:35: Starting Socket connection
+11/04/25 16:16:50: SESSION_MGR: closing session for UUID '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:16:50: KERNEL_SVC: closing session for UUID '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:16:50: GUIDANCE_SMGR: closing session for UUID '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:16:50: SYSTEM_DIAGRAM: closing session for UUID '9caa901b-c1dd-4d7c-be8a-a16bd4abacf4' with name 'vitis-run_compile_riscv_single_cycle'
+11/04/25 16:16:50: STOP_SERVER received, server token: edf4ff0a-cd29-4854-950a-ef6ebaeca0fe, passed token: edf4ff0a-cd29-4854-950a-ef6ebaeca0fe
+11/04/25 16:16:50: Socket received request to stop server.
+11/04/25 16:16:50: Dispatch Server: do_await_stop
+11/04/25 16:16:50: SERVER: destructor for server bound to port 65402
+11/09/25 22:00:24: Running xcd server. This server was built by gradle.
+11/09/25 22:00:24: Server was asked to start on port: '57673'
+11/09/25 22:00:24: Server is using token UUID: '54d4682e-c261-43e0-a519-11bb132a447c'
+11/09/25 22:00:24: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:00:24: Attempting to start server on port '57673'
+11/09/25 22:00:24: Running Dispatch Server
+11/09/25 22:00:24: Version 2.2.0
+11/09/25 22:00:27: Dispatch Server: Accepted socket connection from client
+11/09/25 22:00:27: Starting Socket connection
+11/09/25 22:00:27: EXCHANGE_TOKEN received, server token: 54d4682e-c261-43e0-a519-11bb132a447c, passed token: 54d4682e-c261-43e0-a519-11bb132a447c
+11/09/25 22:00:27: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:00:27: SESSION_MGR: creating session with session uuid: 'a54f38c9-bc54-4953-9e3f-179556f8551b' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:00:27: KERNEL_SVC: creating session with uuid: 'a54f38c9-bc54-4953-9e3f-179556f8551b' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:00:27: GUIDANCE_SMGR: creating guidance session with uuid: 'a54f38c9-bc54-4953-9e3f-179556f8551b' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:00:27: SYSTEM_DIAGRAM: creating session with uuid: 'a54f38c9-bc54-4953-9e3f-179556f8551b' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:00:39: Dispatch Server: Accepted socket connection from client
+11/09/25 22:00:39: Starting Socket connection
+11/09/25 22:01:05: SESSION_MGR: closing session for UUID 'a54f38c9-bc54-4953-9e3f-179556f8551b' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:01:05: KERNEL_SVC: closing session for UUID 'a54f38c9-bc54-4953-9e3f-179556f8551b' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:01:05: GUIDANCE_SMGR: closing session for UUID 'a54f38c9-bc54-4953-9e3f-179556f8551b' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:01:05: SYSTEM_DIAGRAM: closing session for UUID 'a54f38c9-bc54-4953-9e3f-179556f8551b' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:01:05: STOP_SERVER received, server token: 54d4682e-c261-43e0-a519-11bb132a447c, passed token: 54d4682e-c261-43e0-a519-11bb132a447c
+11/09/25 22:01:05: Socket received request to stop server.
+11/09/25 22:01:05: Dispatch Server: do_await_stop
+11/09/25 22:01:05: SERVER: destructor for server bound to port 57673
+11/09/25 22:01:22: Running xcd server. This server was built by gradle.
+11/09/25 22:01:22: Server was asked to start on port: '65350'
+11/09/25 22:01:22: Server is using token UUID: '005e9604-51bc-49dc-97f3-2c07ba8052a0'
+11/09/25 22:01:22: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:01:22: Attempting to start server on port '65350'
+11/09/25 22:01:22: Running Dispatch Server
+11/09/25 22:01:22: Version 2.2.0
+11/09/25 22:01:24: Dispatch Server: Accepted socket connection from client
+11/09/25 22:01:24: Starting Socket connection
+11/09/25 22:01:24: EXCHANGE_TOKEN received, server token: 005e9604-51bc-49dc-97f3-2c07ba8052a0, passed token: 005e9604-51bc-49dc-97f3-2c07ba8052a0
+11/09/25 22:01:24: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:01:24: SESSION_MGR: creating session with session uuid: '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' and name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:24: KERNEL_SVC: creating session with uuid: '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' and name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:24: GUIDANCE_SMGR: creating guidance session with uuid: '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' and name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:24: SYSTEM_DIAGRAM: creating session with uuid: '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' and name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:28: Dispatch Server: Accepted socket connection from client
+11/09/25 22:01:28: Starting Socket connection
+11/09/25 22:01:56: SESSION_MGR: closing session for UUID '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' with name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:56: KERNEL_SVC: closing session for UUID '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' with name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:56: GUIDANCE_SMGR: closing session for UUID '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' with name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:56: SYSTEM_DIAGRAM: closing session for UUID '1b0dc529-b086-4e2f-bd4a-eeef7a6c526d' with name 'v++_compile_riscv_single_cycle'
+11/09/25 22:01:56: STOP_SERVER received, server token: 005e9604-51bc-49dc-97f3-2c07ba8052a0, passed token: 005e9604-51bc-49dc-97f3-2c07ba8052a0
+11/09/25 22:01:56: Socket received request to stop server.
+11/09/25 22:01:56: Dispatch Server: do_await_stop
+11/09/25 22:01:56: SERVER: destructor for server bound to port 65350
+11/09/25 22:02:34: Running xcd server. This server was built by gradle.
+11/09/25 22:02:34: Server was asked to start on port: '55391'
+11/09/25 22:02:34: Server is using token UUID: 'd7369490-2399-474f-87fe-2800427781c1'
+11/09/25 22:02:34: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:02:34: Attempting to start server on port '55391'
+11/09/25 22:02:34: Running Dispatch Server
+11/09/25 22:02:34: Version 2.2.0
+11/09/25 22:02:36: Dispatch Server: Accepted socket connection from client
+11/09/25 22:02:36: Starting Socket connection
+11/09/25 22:02:36: EXCHANGE_TOKEN received, server token: d7369490-2399-474f-87fe-2800427781c1, passed token: d7369490-2399-474f-87fe-2800427781c1
+11/09/25 22:02:36: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:02:36: SESSION_MGR: creating session with session uuid: '8111acaf-6c25-4f99-984e-ff62f8505258' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:02:36: KERNEL_SVC: creating session with uuid: '8111acaf-6c25-4f99-984e-ff62f8505258' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:02:36: GUIDANCE_SMGR: creating guidance session with uuid: '8111acaf-6c25-4f99-984e-ff62f8505258' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:02:36: SYSTEM_DIAGRAM: creating session with uuid: '8111acaf-6c25-4f99-984e-ff62f8505258' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:02:40: Dispatch Server: Accepted socket connection from client
+11/09/25 22:02:40: Starting Socket connection
+11/09/25 22:09:54: SESSION_MGR: closing session for UUID '8111acaf-6c25-4f99-984e-ff62f8505258' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:09:54: KERNEL_SVC: closing session for UUID '8111acaf-6c25-4f99-984e-ff62f8505258' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:09:54: GUIDANCE_SMGR: closing session for UUID '8111acaf-6c25-4f99-984e-ff62f8505258' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:09:54: SYSTEM_DIAGRAM: closing session for UUID '8111acaf-6c25-4f99-984e-ff62f8505258' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:09:54: STOP_SERVER received, server token: d7369490-2399-474f-87fe-2800427781c1, passed token: d7369490-2399-474f-87fe-2800427781c1
+11/09/25 22:09:54: Socket received request to stop server.
+11/09/25 22:09:54: Dispatch Server: do_await_stop
+11/09/25 22:09:54: SERVER: destructor for server bound to port 55391
+11/09/25 22:10:09: Running xcd server. This server was built by gradle.
+11/09/25 22:10:09: Server was asked to start on port: '64954'
+11/09/25 22:10:09: Server is using token UUID: '2bd5a217-37e4-42fc-975b-fa224bac0310'
+11/09/25 22:10:09: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:10:09: Attempting to start server on port '64954'
+11/09/25 22:10:09: Running Dispatch Server
+11/09/25 22:10:09: Version 2.2.0
+11/09/25 22:10:11: Dispatch Server: Accepted socket connection from client
+11/09/25 22:10:11: Starting Socket connection
+11/09/25 22:10:11: EXCHANGE_TOKEN received, server token: 2bd5a217-37e4-42fc-975b-fa224bac0310, passed token: 2bd5a217-37e4-42fc-975b-fa224bac0310
+11/09/25 22:10:11: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:10:11: SESSION_MGR: creating session with session uuid: 'c8df92d1-f243-47b2-9799-a7d3d49758e8' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:11: KERNEL_SVC: creating session with uuid: 'c8df92d1-f243-47b2-9799-a7d3d49758e8' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:11: GUIDANCE_SMGR: creating guidance session with uuid: 'c8df92d1-f243-47b2-9799-a7d3d49758e8' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:11: SYSTEM_DIAGRAM: creating session with uuid: 'c8df92d1-f243-47b2-9799-a7d3d49758e8' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:20: Dispatch Server: Accepted socket connection from client
+11/09/25 22:10:20: Starting Socket connection
+11/09/25 22:10:40: SESSION_MGR: closing session for UUID 'c8df92d1-f243-47b2-9799-a7d3d49758e8' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:40: KERNEL_SVC: closing session for UUID 'c8df92d1-f243-47b2-9799-a7d3d49758e8' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:40: GUIDANCE_SMGR: closing session for UUID 'c8df92d1-f243-47b2-9799-a7d3d49758e8' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:40: SYSTEM_DIAGRAM: closing session for UUID 'c8df92d1-f243-47b2-9799-a7d3d49758e8' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:40: STOP_SERVER received, server token: 2bd5a217-37e4-42fc-975b-fa224bac0310, passed token: 2bd5a217-37e4-42fc-975b-fa224bac0310
+11/09/25 22:10:40: Socket received request to stop server.
+11/09/25 22:10:40: Dispatch Server: do_await_stop
+11/09/25 22:10:40: SERVER: destructor for server bound to port 64954
+11/09/25 22:10:48: Running xcd server. This server was built by gradle.
+11/09/25 22:10:48: Server was asked to start on port: '58914'
+11/09/25 22:10:48: Server is using token UUID: 'd085885d-640c-4b1e-a748-374716a4500b'
+11/09/25 22:10:48: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:10:48: Attempting to start server on port '58914'
+11/09/25 22:10:48: Running Dispatch Server
+11/09/25 22:10:48: Version 2.2.0
+11/09/25 22:10:51: Dispatch Server: Accepted socket connection from client
+11/09/25 22:10:51: Starting Socket connection
+11/09/25 22:10:51: EXCHANGE_TOKEN received, server token: d085885d-640c-4b1e-a748-374716a4500b, passed token: d085885d-640c-4b1e-a748-374716a4500b
+11/09/25 22:10:51: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:10:51: SESSION_MGR: creating session with session uuid: '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:51: KERNEL_SVC: creating session with uuid: '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:51: GUIDANCE_SMGR: creating guidance session with uuid: '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:51: SYSTEM_DIAGRAM: creating session with uuid: '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:10:54: Dispatch Server: Accepted socket connection from client
+11/09/25 22:10:54: Starting Socket connection
+11/09/25 22:11:46: Dispatch Server: Accepted socket connection from client
+11/09/25 22:11:46: Starting Socket connection
+11/09/25 22:13:41: Dispatch Server: Accepted socket connection from client
+11/09/25 22:13:41: Starting Socket connection
+11/09/25 22:15:01: Dispatch Server: Accepted socket connection from client
+11/09/25 22:15:01: Starting Socket connection
+11/09/25 22:19:32: SESSION_MGR: closing session for UUID '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:19:32: KERNEL_SVC: closing session for UUID '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:19:32: GUIDANCE_SMGR: closing session for UUID '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:19:32: SYSTEM_DIAGRAM: closing session for UUID '1d026fbb-bd5a-4e45-aa74-d0bc4e188378' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:19:32: STOP_SERVER received, server token: d085885d-640c-4b1e-a748-374716a4500b, passed token: d085885d-640c-4b1e-a748-374716a4500b
+11/09/25 22:19:32: Socket received request to stop server.
+11/09/25 22:19:32: Dispatch Server: do_await_stop
+11/09/25 22:19:32: SERVER: destructor for server bound to port 58914
+11/09/25 22:37:08: Running xcd server. This server was built by gradle.
+11/09/25 22:37:08: Server was asked to start on port: '55920'
+11/09/25 22:37:08: Server is using token UUID: '8eb36a03-5eb5-46d7-98ea-471da49b63da'
+11/09/25 22:37:08: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:37:08: Attempting to start server on port '55920'
+11/09/25 22:37:08: Running Dispatch Server
+11/09/25 22:37:08: Version 2.2.0
+11/09/25 22:37:10: Dispatch Server: Accepted socket connection from client
+11/09/25 22:37:10: Starting Socket connection
+11/09/25 22:37:10: EXCHANGE_TOKEN received, server token: 8eb36a03-5eb5-46d7-98ea-471da49b63da, passed token: 8eb36a03-5eb5-46d7-98ea-471da49b63da
+11/09/25 22:37:10: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:37:10: SESSION_MGR: creating session with session uuid: '2dd6a38a-8316-450f-bb2b-71eed9505c08' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:10: KERNEL_SVC: creating session with uuid: '2dd6a38a-8316-450f-bb2b-71eed9505c08' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:10: GUIDANCE_SMGR: creating guidance session with uuid: '2dd6a38a-8316-450f-bb2b-71eed9505c08' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:10: SYSTEM_DIAGRAM: creating session with uuid: '2dd6a38a-8316-450f-bb2b-71eed9505c08' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:14: Dispatch Server: Accepted socket connection from client
+11/09/25 22:37:14: Starting Socket connection
+11/09/25 22:37:16: SESSION_MGR: closing session for UUID '2dd6a38a-8316-450f-bb2b-71eed9505c08' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:16: KERNEL_SVC: closing session for UUID '2dd6a38a-8316-450f-bb2b-71eed9505c08' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:16: GUIDANCE_SMGR: closing session for UUID '2dd6a38a-8316-450f-bb2b-71eed9505c08' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:16: SYSTEM_DIAGRAM: closing session for UUID '2dd6a38a-8316-450f-bb2b-71eed9505c08' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:16: STOP_SERVER received, server token: 8eb36a03-5eb5-46d7-98ea-471da49b63da, passed token: 8eb36a03-5eb5-46d7-98ea-471da49b63da
+11/09/25 22:37:16: Socket received request to stop server.
+11/09/25 22:37:16: Dispatch Server: do_await_stop
+11/09/25 22:37:16: SERVER: destructor for server bound to port 55920
+11/09/25 22:37:41: Running xcd server. This server was built by gradle.
+11/09/25 22:37:41: Server was asked to start on port: '55927'
+11/09/25 22:37:41: Server is using token UUID: '78ea2b4c-13b9-4ba3-993e-544e64ef6849'
+11/09/25 22:37:41: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:37:41: Attempting to start server on port '55927'
+11/09/25 22:37:41: Running Dispatch Server
+11/09/25 22:37:41: Version 2.2.0
+11/09/25 22:37:44: Dispatch Server: Accepted socket connection from client
+11/09/25 22:37:44: Starting Socket connection
+11/09/25 22:37:44: EXCHANGE_TOKEN received, server token: 78ea2b4c-13b9-4ba3-993e-544e64ef6849, passed token: 78ea2b4c-13b9-4ba3-993e-544e64ef6849
+11/09/25 22:37:44: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:37:44: SESSION_MGR: creating session with session uuid: '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:44: KERNEL_SVC: creating session with uuid: '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:44: GUIDANCE_SMGR: creating guidance session with uuid: '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:44: SYSTEM_DIAGRAM: creating session with uuid: '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:47: Dispatch Server: Accepted socket connection from client
+11/09/25 22:37:47: Starting Socket connection
+11/09/25 22:37:57: SESSION_MGR: closing session for UUID '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:57: KERNEL_SVC: closing session for UUID '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:57: GUIDANCE_SMGR: closing session for UUID '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:57: SYSTEM_DIAGRAM: closing session for UUID '3a4ef533-9d64-4d5f-ad0e-3c91b445f6a0' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:37:57: STOP_SERVER received, server token: 78ea2b4c-13b9-4ba3-993e-544e64ef6849, passed token: 78ea2b4c-13b9-4ba3-993e-544e64ef6849
+11/09/25 22:37:57: Socket received request to stop server.
+11/09/25 22:37:57: Dispatch Server: do_await_stop
+11/09/25 22:37:57: SERVER: destructor for server bound to port 55927
+11/09/25 22:38:48: Running xcd server. This server was built by gradle.
+11/09/25 22:38:48: Server was asked to start on port: '55428'
+11/09/25 22:38:48: Server is using token UUID: 'f1b176bf-51f6-4801-ae98-85728d45d268'
+11/09/25 22:38:48: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/09/25 22:38:48: Attempting to start server on port '55428'
+11/09/25 22:38:48: Running Dispatch Server
+11/09/25 22:38:48: Version 2.2.0
+11/09/25 22:38:50: Dispatch Server: Accepted socket connection from client
+11/09/25 22:38:50: Starting Socket connection
+11/09/25 22:38:50: EXCHANGE_TOKEN received, server token: f1b176bf-51f6-4801-ae98-85728d45d268, passed token: f1b176bf-51f6-4801-ae98-85728d45d268
+11/09/25 22:38:50: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/09/25 22:38:50: SESSION_MGR: creating session with session uuid: 'c159fdc6-242c-4edc-a419-0cc2006c49ab' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:50: KERNEL_SVC: creating session with uuid: 'c159fdc6-242c-4edc-a419-0cc2006c49ab' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:50: GUIDANCE_SMGR: creating guidance session with uuid: 'c159fdc6-242c-4edc-a419-0cc2006c49ab' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:50: SYSTEM_DIAGRAM: creating session with uuid: 'c159fdc6-242c-4edc-a419-0cc2006c49ab' and name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:53: Dispatch Server: Accepted socket connection from client
+11/09/25 22:38:53: Starting Socket connection
+11/09/25 22:38:55: SESSION_MGR: closing session for UUID 'c159fdc6-242c-4edc-a419-0cc2006c49ab' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:55: KERNEL_SVC: closing session for UUID 'c159fdc6-242c-4edc-a419-0cc2006c49ab' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:55: GUIDANCE_SMGR: closing session for UUID 'c159fdc6-242c-4edc-a419-0cc2006c49ab' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:55: SYSTEM_DIAGRAM: closing session for UUID 'c159fdc6-242c-4edc-a419-0cc2006c49ab' with name 'vitis-run_compile_riscv_single_cycle'
+11/09/25 22:38:55: STOP_SERVER received, server token: f1b176bf-51f6-4801-ae98-85728d45d268, passed token: f1b176bf-51f6-4801-ae98-85728d45d268
+11/09/25 22:38:55: Socket received request to stop server.
+11/09/25 22:38:55: Dispatch Server: do_await_stop
+11/09/25 22:38:55: SERVER: destructor for server bound to port 55428
+11/19/25 16:39:14: Running xcd server. This server was built by gradle.
+11/19/25 16:39:14: Server was asked to start on port: '52928'
+11/19/25 16:39:14: Server is using token UUID: 'f14cc108-a840-4a26-9587-197c14291e17'
+11/19/25 16:39:14: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/19/25 16:39:14: Attempting to start server on port '52928'
+11/19/25 16:39:14: Running Dispatch Server
+11/19/25 16:39:14: Version 2.2.0
+11/19/25 16:39:16: Dispatch Server: Accepted socket connection from client
+11/19/25 16:39:16: Starting Socket connection
+11/19/25 16:39:16: EXCHANGE_TOKEN received, server token: f14cc108-a840-4a26-9587-197c14291e17, passed token: f14cc108-a840-4a26-9587-197c14291e17
+11/19/25 16:39:17: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/19/25 16:39:17: SESSION_MGR: creating session with session uuid: '96e5a1bc-7c19-48e3-b947-868be3beecaf' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:17: KERNEL_SVC: creating session with uuid: '96e5a1bc-7c19-48e3-b947-868be3beecaf' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:17: GUIDANCE_SMGR: creating guidance session with uuid: '96e5a1bc-7c19-48e3-b947-868be3beecaf' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:17: SYSTEM_DIAGRAM: creating session with uuid: '96e5a1bc-7c19-48e3-b947-868be3beecaf' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:26: Dispatch Server: Accepted socket connection from client
+11/19/25 16:39:26: Starting Socket connection
+11/19/25 16:39:30: SESSION_MGR: closing session for UUID '96e5a1bc-7c19-48e3-b947-868be3beecaf' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:30: KERNEL_SVC: closing session for UUID '96e5a1bc-7c19-48e3-b947-868be3beecaf' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:30: GUIDANCE_SMGR: closing session for UUID '96e5a1bc-7c19-48e3-b947-868be3beecaf' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:30: SYSTEM_DIAGRAM: closing session for UUID '96e5a1bc-7c19-48e3-b947-868be3beecaf' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:39:30: STOP_SERVER received, server token: f14cc108-a840-4a26-9587-197c14291e17, passed token: f14cc108-a840-4a26-9587-197c14291e17
+11/19/25 16:39:30: Socket received request to stop server.
+11/19/25 16:39:30: Dispatch Server: do_await_stop
+11/19/25 16:39:30: SERVER: destructor for server bound to port 52928
+11/19/25 16:44:49: Running xcd server. This server was built by gradle.
+11/19/25 16:44:49: Server was asked to start on port: '51400'
+11/19/25 16:44:49: Server is using token UUID: '5be54fe8-d35b-4529-8608-0f732508e220'
+11/19/25 16:44:49: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+11/19/25 16:44:49: Attempting to start server on port '51400'
+11/19/25 16:44:49: Running Dispatch Server
+11/19/25 16:44:49: Version 2.2.0
+11/19/25 16:44:52: Dispatch Server: Accepted socket connection from client
+11/19/25 16:44:52: Starting Socket connection
+11/19/25 16:44:52: EXCHANGE_TOKEN received, server token: 5be54fe8-d35b-4529-8608-0f732508e220, passed token: 5be54fe8-d35b-4529-8608-0f732508e220
+11/19/25 16:44:52: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+11/19/25 16:44:52: SESSION_MGR: creating session with session uuid: '59e26135-abca-4eb1-832d-c8066110f7f1' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:44:52: KERNEL_SVC: creating session with uuid: '59e26135-abca-4eb1-832d-c8066110f7f1' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:44:52: GUIDANCE_SMGR: creating guidance session with uuid: '59e26135-abca-4eb1-832d-c8066110f7f1' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:44:52: SYSTEM_DIAGRAM: creating session with uuid: '59e26135-abca-4eb1-832d-c8066110f7f1' and name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:44:55: Dispatch Server: Accepted socket connection from client
+11/19/25 16:44:55: Starting Socket connection
+11/19/25 16:45:07: SESSION_MGR: closing session for UUID '59e26135-abca-4eb1-832d-c8066110f7f1' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:45:07: KERNEL_SVC: closing session for UUID '59e26135-abca-4eb1-832d-c8066110f7f1' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:45:07: GUIDANCE_SMGR: closing session for UUID '59e26135-abca-4eb1-832d-c8066110f7f1' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:45:07: SYSTEM_DIAGRAM: closing session for UUID '59e26135-abca-4eb1-832d-c8066110f7f1' with name 'vitis-run_compile_riscv_single_cycle'
+11/19/25 16:45:07: STOP_SERVER received, server token: 5be54fe8-d35b-4529-8608-0f732508e220, passed token: 5be54fe8-d35b-4529-8608-0f732508e220
+11/19/25 16:45:07: Socket received request to stop server.
+11/19/25 16:45:07: Dispatch Server: do_await_stop
+11/19/25 16:45:07: SERVER: destructor for server bound to port 51400

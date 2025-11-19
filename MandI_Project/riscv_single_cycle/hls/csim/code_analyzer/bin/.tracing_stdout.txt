@@ -1,0 +1,19 @@
+=== Starting RISC-V Single Cycle Processor Simulation ===
+Cycle 0 completed.
+Cycle 1 completed.
+Cycle 2 completed.
+Cycle 3 completed.
+Cycle 4 completed.
+Cycle 5 completed.
+Cycle 6 completed.
+Cycle 7 completed.
+Cycle 8 completed.
+Cycle 9 completed.
+Cycle 10 completed.
+Cycle 11 completed.
+=== Simulation Finished ===
+
+Data Memory[0] = 15
+Test PASSED: MEM[0] correctly = 15
+
+=== End of Testbench ===
